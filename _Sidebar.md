@@ -1,9 +1,7 @@
 - [Home](Home)
 - [Onboarding](Onboarding)
-- Brief overview of the lab
-- [About the lab](About-the-lab)
-   - [Vision and values](Vision-and-values)
-   - Lab members
+- [About the lab: Projects and values](About-the-lab)
+   - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
 - Research
   - Tropical cyclones 
   - Flooding
@@ -25,6 +23,7 @@
    - Document templates
       - [Document naming](Document-naming)
       - [Goals planning](Goals-planning)
+      - [Project Management](Project-Management-Docs)
       - Manuscripts
    - PhD student milestones
    - Outreach
