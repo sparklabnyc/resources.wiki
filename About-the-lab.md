@@ -20,9 +20,10 @@ Ongoing Subprojects:
 [Project Repository](https://github.com/sparklabnyc/nber_mortality_process_2024)     
 
 
-**ERA5 grids into national and sub-national boundaries worldwide**
- [Project Repository](https://github.com/sparklabnyc/ERA5-grids-into-national-subnational-boundaries-Worldwide)
+**ERA5 grids into national and sub-national boundaries worldwide**   
+ [Project Repository](https://github.com/sparklabnyc/ERA5-grids-into-national-subnational-boundaries-Worldwide)  
 
+Adding new projects:   
 **Project Title**    
 [Publication citation and link]    
 [Data/code and links]    
