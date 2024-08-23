@@ -10,9 +10,6 @@
     - [Processing shape data](Processing-shape-data)
     - [Fixing defunct US county codes](Fixing-defunct-US-county-codes)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
-  - Mental health
-  - Aging 
-  - Disparities
 - Lab infrastructure and resources
    - Ethics and IRB
       - Do I need IRB?
