@@ -3,7 +3,7 @@
 - [About the lab: Projects and values](About-the-lab)
    - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
 - [Research](Research)
-  - Bayesian modelling for environmental health
+  - [Bayesian modelling for environmental health](Bayesian modelling for environmental health)
     - [Bayesian models in numpyro](Bayesian-models-in-numpyro)
     - [Postprocessing model estimates](Postprocessing-model-estimates)
     - [Simulating mortality data](Simulating-mortality-data)
