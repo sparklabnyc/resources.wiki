@@ -18,7 +18,7 @@
       - [Document naming](Document-naming)
       - [Goals planning](Goals-planning)
       - [Project Management](Project-Management-Docs)
-      - Manuscripts
+      - [Manuscripts](Manuscripts)
    - PhD student milestones
    - Outreach
       - Community work
