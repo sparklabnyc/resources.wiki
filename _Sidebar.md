@@ -3,14 +3,14 @@
 - [About the lab: Projects and values](About-the-lab)
    - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
 - [Research](Research)
-  - [Bayesian modelling for environmental health](Bayesian modelling for environmental health)
+  - Bayesian modelling for environmental health
     - [Bayesian models in numpyro](Bayesian-models-in-numpyro)
     - [Postprocessing model estimates](Postprocessing-model-estimates)
     - [Simulating mortality data](Simulating-mortality-data)
     - [Processing shape data](Processing-shape-data)
     - [Fixing defunct US county codes](Fixing-defunct-US-county-codes)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
-- [Lab infrastructure and resources](Lab infrastructure and resources)
+- Lab infrastructure and resources
    - Ethics and IRB
       - Do I need IRB?
       - RASCAL
