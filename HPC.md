@@ -19,11 +19,90 @@ Users log in to the cluster's submit node, located at [ginsburg.rcs.columbia.edu
 
 Once prompted,  you need to provide your usual Columbia password.
 
+To login with Putty, type in username@burg.rcs.columbia.edu, then provide your password
+
 ## Submit Account
 You must specify your account whenever you submit a job to the cluster. 
 
 ehsmsph | Environmental Health Sciences Mailman School of Public Health
 -- | --
+
+*It is important to switch from the login node (original node you log into) and the ehs node, where you will run jobs
+This code will switch to the ehs node, and open a 2 hour session
+srun --pty -t 0-2:00 -A ehsmsph /bin/bash
+
+*If you will use R, make sure you install R in the cluster environment if not already installed
+To see available versions: module avail R
+To install R: module load R/4.4.2
+To confirm: R --version
+
+##Linking your github to the cluster environment
+*There are likely multiple ways to do this, this is what Wil did*
+1. Generate SSH key on cluster
+ssh-keygen -t rsa -b 4096 -C "your_email@cumc.columbia.edu"
+
+When prompted:
+"Enter file in which to save the key" — just press Enter to accept the default:
+~/.ssh/id_rsa
+You can optionally enter a passphrase (recommended for security) or leave it blank.
+You should now have:
+~/.ssh/id_rsa → your private key (never share)
+~/.ssh/id_rsa.pub → your public key (safe to share)
+
+2. Add your public key to Github
+Copy public key:
+cat ~/.ssh/id_rsa.pub
+
+Then:
+Go to: https://github.com/settings/keys
+Click "New SSH key"
+Title: something meaningful like Cluster SSH Key
+Key: paste the full output from the cat command
+Click "Add SSH key"
+
+3. Test the connection
+Verify GitHub recognizes your key:
+ssh -T git@github.com
+
+If it works, you’ll see:
+Hi your-username! You've successfully authenticated...
+
+4. Configure Git
+git config --global user.name "Your Full Name"
+git config --global user.email "your_email@institution.edu"
+
+5. Use github!
+Clone repos using the SSH URL:
+git clone git@github.com:your-username/your-repo.git
+
+From the cluster you can now push:
+git add .
+git commit -m "Update results"
+git push origin main
+
+and pull:
+git pull origin main
+
+6. In R, if not already done, set up the git connection and clone the repo
+1. Copy the SSH URL from GitHub
+Go to your GitHub repo (e.g., https://github.com/sparklabnyc/resources)
+Click "Code" → Choose SSH tab → Copy this:
+git@github.com:sparklabnyc/resources.git
+
+2.In RStudio: Clone the Repo
+File → New Project → Version Control → Git
+
+Repository URL: paste the SSH link (git@github.com:...)
+Project Directory Name: e.g., resources
+Create Project As Subdirectory Of: e.g., ~/Documents/code/
+Click Create Project.
+
+RStudio will:
+Clone the GitHub repo
+Create a new .Rproj file
+Set up Git tab in the RStudio toolbar
+
+*Now you should be able to make commits push locally in R onto git, which can then be pulled onto the cluster
 
 ## Submit Shell Scripts
 The script will run the R script. The output will be written to a file in your current directory.
@@ -47,6 +126,31 @@ The script will run the R script. The output will be written to a file in your c
     # Command to execute R code using srun
     srun Rscript name_of_Rscript.R > ${OUTPUT_DIR}/routput_${TIMESTAMP} 2>&1
 
+#Furhter example script from Wil
+-you need to use the 'nano' command in linux to edit text and create an .sh script, recommend typing out and creating in R first
+-this .sh script is created in nano, and it runs the Rscript "tthm_ginsburg_Step1.R"; so this R script needs to exist on your cluster environment
+For me I pulled it from github 
+
+#!/bin/bash
+  
+#SBATCH -A ehsmsph         
+#SBATCH --job-name=tthm_step1
+#SBATCH -N 1
+#SBATCH -c 8
+#SBATCH --time=8:00:00              
+#SBATCH --mem=256G
+#SBATCH --output=tthm_step1_%j.out
+#SBATCH --error=tthm_step1_%j.err
+
+# Load R module
+module load R/4.4.2
+
+# Navigate to the Git project folder
+cd ~/CWSDBP/CWSDBP_git
+
+# Run the R script
+Rscript tthm_ginsburg_Step1.R
+
 ## Job Submission
 If this script is saved as helloworld.sh you can submit it to the cluster with:
 
@@ -55,6 +159,12 @@ If this script is saved as helloworld.sh you can submit it to the cluster with:
 This job will create one output file name slurm-####.out, where the #'s will be replaced by the job ID assigned by Slurm. If all goes well the file will contain the words "Hello World" and the current date and time.
 
 See the [Slurm Quick Start Guide](http://slurm.schedmd.com/quickstart.html) for a more in-depth introduction on using the Slurm scheduler.
+
+#In the Wil example
+sbatch run_tthm_step1.sh
+in the cluster runs the job
+squeue -u $USER
+to see if the job is still running
 
 ## Tips in operating the Slrum
 ### [Installing R Packages on Ginsburg](https://confluence.columbia.edu/confluence/display/rcs/Ginsburg+-+Job+Examples#GinsburgJobExamples-InstallingRPackagesonGinsburg)
