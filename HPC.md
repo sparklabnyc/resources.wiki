@@ -126,7 +126,7 @@ The script will run the R script. The output will be written to a file in your c
     # Command to execute R code using srun
     srun Rscript name_of_Rscript.R > ${OUTPUT_DIR}/routput_${TIMESTAMP} 2>&1
 
-#Furhter example script from Wil
+#Further example script from Wil
 -you need to use the 'nano' command in linux to edit text and create an .sh script, recommend typing out and creating in R first
 -this .sh script is created in nano, and it runs the Rscript "tthm_ginsburg_Step1.R"; so this R script needs to exist on your cluster environment
 For me I pulled it from github 
