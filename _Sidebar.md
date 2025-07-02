@@ -1,8 +1,9 @@
 - [Home](Home)
-- [Onboarding](Onboarding)
 - [About the lab: Projects and values](About-the-lab)
-   - [Lab culture](Lab-culture)
    - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
+- [Onboarding](Onboarding)
+   - [Lab meetings](Lab-meetings)
+   - [Practicalities](Practicalities)
 - [Research](Research)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
     - [Bayesian models in numpyro](Bayesian-models-in-numpyro)
@@ -11,6 +12,14 @@
     - [Processing shape data](Processing-shape-data)
     - [Fixing defunct US county codes](Fixing-defunct-US-county-codes)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
+  - [Project Ideas & How to Contribute](Project-Proposal)
+- [Computing]
+   - [OS setup](OS-setup)
+   - [HPC](HPC)
+   - [R project template](R-project-setup)
+   - [Coding resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#coding)
+- [Training]
+   - [Reading and learning](Reading-and-learning)
 - [Lab infrastructure and resources](Lab-infrastructure-and-resources)
    - [Ethics and IRB](Ethics-and-IRB)
       - Do I need IRB?
@@ -21,16 +30,8 @@
       - [Project Management](Project-Management-Docs)
       - [Manuscripts](Manuscripts)
    - PhD student milestones
-   - Outreach
-      - Community work
-      - Talking to the press
-   - Computing
-     - [OS setup](OS-setup)
-     - [HPC](HPC)
-     - [R project template](R-project-setup)
-     - [Coding resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#coding)
-   - [Reading and learning](Reading-and-learning)
-   - [Lab meetings](Lab-meetings)
-   - [Practicalities](Practicalities)
+- Outreach
+   - Community work
+   - Talking to the press
 - Courses and training
 - Contact
