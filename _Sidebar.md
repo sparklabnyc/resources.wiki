@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Onboarding](Onboarding)
 - [About the lab: Projects and values](About-the-lab)
+   - [Lab culture](Lab-culture)
    - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
 - [Research](Research)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
