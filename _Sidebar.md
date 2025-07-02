@@ -11,7 +11,7 @@
     - [Fixing defunct US county codes](Fixing-defunct-US-county-codes)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
 - [Lab infrastructure and resources](Lab-infrastructure-and-resources)
-   - Ethics and IRB
+   - [Ethics and IRB](Ethics-and-IRB)
       - Do I need IRB?
       - RASCAL
    - Document templates
