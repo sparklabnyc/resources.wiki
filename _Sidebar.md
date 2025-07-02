@@ -13,12 +13,12 @@
     - [Fixing defunct US county codes](Fixing-defunct-US-county-codes)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
   - [Project Ideas & How to Contribute](Project-Proposal)
-- [Computing]
+- Computing
    - [OS setup](OS-setup)
    - [HPC](HPC)
    - [R project template](R-project-setup)
    - [Coding resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#coding)
-- [Courses and training]
+- Courses and training
    - [Reading and learning](Reading-and-learning)
 - [Lab infrastructure and resources](Lab-infrastructure-and-resources)
    - [Ethics and IRB](Ethics-and-IRB)
