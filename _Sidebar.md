@@ -18,7 +18,7 @@
    - [HPC](HPC)
    - [R project template](R-project-setup)
    - [Coding resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#coding)
-- [Training]
+- [Courses and training]
    - [Reading and learning](Reading-and-learning)
 - [Lab infrastructure and resources](Lab-infrastructure-and-resources)
    - [Ethics and IRB](Ethics-and-IRB)
@@ -33,5 +33,4 @@
 - Outreach
    - Community work
    - Talking to the press
-- Courses and training
 - [Contact](Contacts)
