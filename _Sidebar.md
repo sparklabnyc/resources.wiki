@@ -1,6 +1,8 @@
 - [Home](Home)
-- [About the lab: Projects and values](About-the-lab)
+- [About the lab:](About-the-lab)
    - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
+   - Projects and values
+   - PhD student milestones
 - [Onboarding](Onboarding)
    - [Lab meetings](Lab-meetings)
    - [Practicalities](Practicalities)
@@ -29,7 +31,6 @@
       - [Goals planning](Goals-planning)
       - [Project Management](Project-Management-Docs)
       - [Manuscripts](Manuscripts)
-   - PhD student milestones
 - Outreach
    - Community work
    - Talking to the press
