@@ -1,7 +1,13 @@
 # 2025
 
+## September 2025
+- Gabriela Imbert
+
+## August 2025
+- ISEE practice talks
+
 ## June 2025
-- TBD
+- Jiaye Ge
 
 ## May 2025
 - Heather McBrien and Fin Mooney
