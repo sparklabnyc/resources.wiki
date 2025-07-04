@@ -44,8 +44,17 @@ Once approved, your changes will be merged into the main wiki!
 
 ## Learning Markdown
 [Simple Markdown tutorial](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-- TBC
+#### Markdown is suppose to be a easy, readable, and lightweight Language so the best way to learn is to try !
+- Use `#` for section headers.`#` through `######` get progressively smaller.
+- Use `-` for bullet points. You can add spaces before them to indent.
+- Use `[text](link)` to link somewhere, like another website.
+- Use `[text](Page Name)` to link to other pagesand `[[page-name#section-name]]` to link to a specific section.
+- Use backticks `` `text` `` to get monospaced text with a gray background
+- You can also make code/text blocks by using three backticks: 
+- Here’s a more comprehensive resource for understanding Markdown syntax: [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) 
+
 ## Important Notes
-- Avoid deleting significant content without prior notice.  
+- Avoid deleting significant content without prior notice.
+- Always Proofread your edits  
 - Always backup important pages before making large edits.  
 - Keep the wiki updated and accurate for all lab members.
