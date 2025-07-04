@@ -23,16 +23,19 @@
    - [Coding resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#coding)
 - Courses and training
    - [Reading and learning](Reading-and-learning)
+   - [Resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#Resources)
 - [Lab infrastructure and resources](Lab-infrastructure-and-resources)
    - [Ethics and IRB](Ethics-and-IRB)
-      - Do I need IRB?
-      - RASCAL
+      - IRB and Rascal
+      - Code of Conduct
+      - Online Safety
+   - [Editing the Wiki](Editing-the-Wiki)
    - Document templates
       - [Document naming](Document-naming)
       - [Goals planning](Goals-planning)
       - [Project Management](Project-Management-Docs)
       - [Manuscripts](Manuscripts)
-- Outreach
-   - Community work
+- [Outreach](Outreach)
    - [Press Coverage](https://sparklabnyc.github.io/site/press_coverage.html)
+   - Open Resources
 - [Contact](Contacts)
