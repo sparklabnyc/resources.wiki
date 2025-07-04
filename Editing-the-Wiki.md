@@ -1,4 +1,4 @@
-# Editing the Wiki
+
 
 This page provides guidelines for contributing to and editing the lab wiki. Please update and contribute to the Wiki!
 
