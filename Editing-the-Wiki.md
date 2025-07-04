@@ -44,7 +44,8 @@ Once approved, your changes will be merged into the main wiki!
 
 ## Learning Markdown
 [Simple Markdown tutorial](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-#### Markdown is suppose to be a easy, readable, and lightweight Language so the best way to learn is to try !
+ 
+Markdown is suppose to be a easy, readable, and lightweight Language so the best way to learn is to try !
 - Use `#` for section headers.`#` through `######` get progressively smaller.
 - Use `-` for bullet points. You can add spaces before them to indent.
 - Use `[text](link)` to link somewhere, like another website.
