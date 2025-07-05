@@ -38,5 +38,5 @@
       - [Manuscripts](Manuscripts)
 - [Outreach](Outreach)
    - [Press Coverage](https://sparklabnyc.github.io/site/press_coverage.html)
-   - Open Resources
+   - [Open Source](Open-Source)
 - [Contact](Contacts)
