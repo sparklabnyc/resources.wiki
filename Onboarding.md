@@ -10,3 +10,7 @@ When joining the lab, here are a few things you need to do:
   - Get a GitHub account (if you are a student, or a teacher, [sign up to GitHub Education](https://education.github.com/discount_requests/application) to access Pro and Copilot.
 - Get organised: [Zotero](https://www.zotero.org/) for tracking all papers and reading, Slack for quick communication.
 - Read, and then [contribute to this wiki](Home). It's a living breathing document which needs your input!
+
+### Getting Started
+
+- TBC
