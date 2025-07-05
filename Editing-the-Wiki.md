@@ -51,7 +51,7 @@ Markdown is suppose to be a easy, readable, and lightweight Language so the best
 - Use `[text](link)` to link somewhere, like another website.
 - Use `[text](Page Name)` to link to other pagesand `[[page-name#section-name]]` to link to a specific section.
 - Use backticks `` `text` `` to get monospaced text with a gray background
-- You can also make code/text blocks by using three backticks: 
+- You can also make code/text blocks by using three backticks (```) 
 - Here’s a more comprehensive resource for understanding Markdown syntax: [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) 
 
 ## Important Notes
