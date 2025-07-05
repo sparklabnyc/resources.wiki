@@ -1,7 +1,3 @@
-# Lab Contacts
-
-This page provides contact information for reaching out to the lab.
-
 ## General Contact
 
 For general inquiries about the lab, research collaborations, or opportunities:
