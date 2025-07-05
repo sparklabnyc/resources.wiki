@@ -1,11 +1,15 @@
-### Outreach & Press
+### Open Source 
+
+### Press Coverage
 
 TBC
 
-### Public Engagements
+### Community Engagements
 
 TBC
 
 ### Get Involved
 
 TBC
+
+### Contact
