@@ -24,7 +24,7 @@
    - [Coding resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#coding)
 - Courses and training
    - [Reading and learning](Reading-and-learning)
-   - [Resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#Resources)
+   - [Resources](Resources)
 - [Lab infrastructure and resources](Lab-infrastructure-and-resources)
    - [Ethics and IRB](Ethics-and-IRB)
       - IRB and Rascal
