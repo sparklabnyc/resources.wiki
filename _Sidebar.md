@@ -7,6 +7,7 @@
    - [Lab Activities](https://sparklabnyc.github.io/site/lab_activities.html)
 - [Onboarding](Onboarding)
    - [Lab meetings](Lab-meetings)
+   - [Expectations](Expectations)
    - [Practicalities](Practicalities)
 - [Research](Research)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
