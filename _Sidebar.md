@@ -39,4 +39,4 @@
 - [Outreach](Outreach)
    - [Press Coverage](https://sparklabnyc.github.io/site/press_coverage.html)
    - [Open Source](Open-Source)
-- [Contact](Contacts)
+- [Contact](Outreach#Contact)
