@@ -1,6 +1,3 @@
-
-## Press Coverage
-
 ## Community Engagements
 
 TBC
