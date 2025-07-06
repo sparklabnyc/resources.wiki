@@ -1,4 +1,4 @@
-## Community Engagements
+## Community Events
 
 TBC
 
@@ -14,7 +14,22 @@ When using our code, data, or methods in your research, please cite the relevant
 ### Questions or Issues?
 If you have questions about using or citing our work, or encounter any problems please reach out to the corresponding authors instead.
 
-## Get Involved
+## Getting Involved
+
+**Research Collaborations**
+
+TBC
+
+**Student and Volunteer Opportunities**
+
+We offer opportunities for students, interns, and volunteers to contribute to our research
+
+To get started: 
+- Check our [Lab Members Page](https://sparklabnyc.github.io/site/the_team.html) for current openings
+- Read our [onboarding page](https://github.com/sparklabnyc/resources/wiki/Onboarding) for more details and the process
+ - Send a email with your CV and statement of intrest for inquiries
+
+**Community Engagement**
 
 TBC
 
