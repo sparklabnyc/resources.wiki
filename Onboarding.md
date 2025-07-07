@@ -13,4 +13,7 @@ When joining the lab, here are a few things you need to do:
 
 ### Getting Started
 
-- TBC
+Once you’ve settled in with your accounts and tools, here’s how to get started:
+- Fill out [Goals Planning Document](https://github.com/sparklabnyc/resources/wiki/Goals-planning). Think about your skills and what you’d like to learn.
+- Explore ongoing Projects; Read through our [Projects](https://github.com/sparklabnyc/resources/wiki/About-the-lab#Projects) page or check Slack updates to see what’s happening now.
+- Propose new ideas; Draft a short description: your question, what data you’d need, what method you’d try.
