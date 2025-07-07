@@ -6,9 +6,16 @@
 
 ## Programming & Data Analysis
 ### R
-TBC
+- [R for Data Science](https://r4ds.hadley.nz/) great for beginner introduction to R
+- Video on the basics of R usage: [Learning R in 39 Minutes](https://www.youtube.com/watch?v=yZ0bV2Afkjc)
+- Learn [Tidyverse](https://style.tidyverse.org/) (the basic fundamental library for R data science). Check out more on Tidyverse on their [website](https://www.tidyverse.org/)
+- [CS50's Introduction to programming with R](https://www.youtube.com/playlist?list=PLhQjrBD2T382yfNp_-xzX244d-O9W6YmD)
+
 ### Python
-TBC
+- [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) - covers basic python, NumPy Pandas, matploylib, and beginner Machine Learning.
+- [Github's Python Resources and Python for Everybody​​ PY4E](https://github.com/openlists/PythonResources)
+- [CS50's Introduction to programming with Python](https://pll.harvard.edu/course/cs50s-introduction-programming-python)
+
 ## Research Methods
 TBC
 ## Academic Writing
