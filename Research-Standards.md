@@ -25,6 +25,12 @@ Use this page as a quick reference for good practices and the process of approac
 - Check whether IRB approval is needed, see more on [IRB & Rascal](https://github.com/sparklabnyc/resources/wiki/Ethics-and-IRB)
 - Create documentation and management plans to keep organization of your project
 
+## How to manage and clean data
+TBC
+
+## How to generate clear figures and visuals
+TBC
+
 ## Where to learn more
 - [Computing and Coding Resources](https://github.com/sparklabnyc/resources/wiki/Resources)
 - [Reading and Learning](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning)
