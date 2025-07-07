@@ -10,6 +10,7 @@
 - Video on the basics of R usage: [Learning R in 39 Minutes](https://www.youtube.com/watch?v=yZ0bV2Afkjc)
 - Learn [Tidyverse](https://style.tidyverse.org/) (the basic fundamental library for R data science). Check out more on Tidyverse on their [website](https://www.tidyverse.org/)
 - [CS50's Introduction to programming with R](https://www.youtube.com/playlist?list=PLhQjrBD2T382yfNp_-xzX244d-O9W6YmD)
+- [Reproducible R](https://geanders.github.io/RProgrammingForResearch/)
 
 ### Python
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) - covers basic python, NumPy Pandas, matploylib, and beginner Machine Learning.
