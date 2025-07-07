@@ -7,7 +7,7 @@
    - [Lab Activities](https://sparklabnyc.github.io/site/lab_activities.html)
 - [Onboarding](Onboarding)
    - [Expectations](Expectations)
-   - [Project Ideas & How to Contribute](Project-Proposal)
+   - [Project Proposal](Project-Proposal)
    - [Lab meetings](Lab-meetings)
    - [Practicalities](Practicalities)
 - [Research](Research)
