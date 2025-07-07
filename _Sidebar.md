@@ -29,9 +29,9 @@
    - [Resources](Resources)
 - Lab infrastructure and resources
    - [Ethics and IRB](Ethics-and-IRB)
-      - IRB and Rascal
-      - Code of Conduct
-      - Online Safety
+      - [IRB and Rascal](Ethics-and-IRB#IRB and Rascal)
+      - [Code of Conduct](Ethics-and-IRB#Code of Conduct)
+      - [Online Safety](Ethics-and-IRB#Online Safety)
    - [Editing the Wiki](Editing-the-Wiki)
    - Document templates
       - [Document naming](Document-naming)
