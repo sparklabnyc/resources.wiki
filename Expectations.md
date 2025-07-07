@@ -1,4 +1,4 @@
-## Expectation, Mentorship, and Lab Culture
+## Expectations, Mentorship, and Lab Culture
 
 ### What we expect from you
 TBC
