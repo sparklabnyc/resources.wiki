@@ -1,16 +1,30 @@
 ## Expectations, Mentorship, and Lab Culture
 
 ### What we expect from you
-TBC
+As a member of Spark Lab NYC, you are expected to:
+- Be Reliable, show up on time for meetings and communicate properly
+- Work ethically and engage with curiosity
+- Keep Learning
+- Collaborate effectively and respectfully
+- Stay Organized and complete task on time
 
 ### What can you expect from us
-TBC
+- Encourage growth - We support your goals, whether you're here to learn, publish, or gain experience
+- Give fair credit - Acknowledgements and contributions are noted 
+- Being transparent - We'll be clear in your role and responsibilities 
+- Offer regulars check-ins - Mentors and staff will meet with you regularly
+- Provide supportive mentorships - You will have a mentor to guide you in your research 
 
 ### Mentorship & Professional Development
 TBC
 
 ### Lab Culture Principles
-TBC
+- Ask Questions
+- Respect diversity
+- No Ad Hominem
+- Balance work-life relations
+- Share knowledge and contribute
 
 ### If Issues Come Up
-TBC
+
+If you ever feel that you’re not receiving sufficient support or need to raise a concern, please don’t hesitate to ask for help.
