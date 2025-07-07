@@ -7,6 +7,7 @@
    - [Lab Activities](https://sparklabnyc.github.io/site/lab_activities.html)
 - [Onboarding](Onboarding)
    - [Expectations](Expectations)
+   - [Project Ideas & How to Contribute](Project-Proposal)
    - [Lab meetings](Lab-meetings)
    - [Practicalities](Practicalities)
 - [Research](Research)
@@ -17,7 +18,6 @@
     - [Processing shape data](Processing-shape-data)
     - [Fixing defunct US county codes](Fixing-defunct-US-county-codes)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
-  - [Project Ideas & How to Contribute](Project-Proposal)
 - Computing
    - [OS setup](OS-setup)
    - [HPC](HPC)
