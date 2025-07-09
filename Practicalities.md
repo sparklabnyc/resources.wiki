@@ -8,18 +8,6 @@
 
 Regular group meeting held once a month usually on a Wednesday (if you don't have the next one booked in your calendar you should so ask Robbie).
 
-__Schedule of presentations__:
-
-__2024__
-
-January
-
-Theo Rashid talking about Bayesian spatiotemporal modelling template and lab wiki
-
-Robbie discussing lab values
-
-__2023__
-
 To add previous meetings
 
 ### Templates and documents
