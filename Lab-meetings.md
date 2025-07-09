@@ -10,7 +10,8 @@
 - Jiaye Ge
 
 ## May 2025
-- Heather McBrien and Fin Mooney
+- Heather McBrien
+- Fin Mooney
 
 ## April 2025
 - Lincole Jiang
@@ -60,7 +61,8 @@
 - 
 
 ## January 2024
-- 
+- Theo Rashid
+- Robbie M. Parks
 
 # 2023
 
