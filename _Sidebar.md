@@ -11,6 +11,7 @@
    - [Lab meetings](Lab-meetings)
    - [Practicalities](Practicalities)
 - [Research](Research)
+  - [Mortality data](Mortality-data)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
     - [Bayesian models in numpyro](Bayesian-models-in-numpyro)
     - [Postprocessing model estimates](Postprocessing-model-estimates)
