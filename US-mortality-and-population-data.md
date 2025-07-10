@@ -15,7 +15,7 @@ Not allowed on any GitHub repos on SPARK LAB NYC GitHub
 
 ### Local (Robbie's office computer)
 
-~/data/population/US/state (on Robbie office computer. Ask if you need access.) (Need to move here).
+~/data/population/US/state/raw/ (on Robbie office computer. Ask if you need access.) (Need to move here).
 
 ### In SPARK Lab NYC
 
@@ -30,3 +30,14 @@ https://github.com/sparklabnyc/us_national_mortality_processing_2025/
 ### Local (Robbie's office computer)
 
 ~/data/mortality/US/state/processed/race/ (on Robbie office computer. Ask if you need access.) (Need to change to make more general e.g., ~/data/mortality/US/state/processed/YEAR/
+
+## Location of processed population files
+
+### Local (Robbie's office computer)
+
+~/data/population/US/state/processed/ (on Robbie office computer. Ask if you need access.) (Need to move here).
+
+### In SPARK Lab NYC
+
+GitHub repo: https://github.com/sparklabnyc/us_national_mortality_processing_2025/tree/main/01_data/population/
+
