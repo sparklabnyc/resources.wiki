@@ -1,3 +1,7 @@
+## GitHub repos to process files
+
+https://github.com/sparklabnyc/us_national_mortality_processing_2025/
+
 ##  Location of raw mortality files
 
 ### Local (Robbie's office computer)
@@ -20,10 +24,6 @@ Not allowed on any GitHub repos on SPARK LAB NYC GitHub
 ### In SPARK Lab NYC
 
 GitHub repo: https://github.com/sparklabnyc/us_national_mortality_processing_2025/tree/main/01_data/population/
-
-## GitHub repos to process files
-
-https://github.com/sparklabnyc/us_national_mortality_processing_2025/
 
 ##  Location of processed mortality files
 
