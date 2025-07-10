@@ -31,6 +31,10 @@ https://github.com/sparklabnyc/us_national_mortality_processing_2025/
 
 ~/data/mortality/US/state/processed/race/ (on Robbie office computer. Ask if you need access.) (Need to change to make more general e.g., ~/data/mortality/US/state/processed/YEAR/
 
+### In SPARK Lab NYC
+
+Not allowed on any GitHub repos on SPARK LAB NYC GitHub
+
 ## Location of processed population files
 
 ### Local (Robbie's office computer)
@@ -40,4 +44,3 @@ https://github.com/sparklabnyc/us_national_mortality_processing_2025/
 ### In SPARK Lab NYC
 
 GitHub repo: https://github.com/sparklabnyc/us_national_mortality_processing_2025/tree/main/01_data/population/
-
