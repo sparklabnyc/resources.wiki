@@ -2,7 +2,7 @@
 
 ### Local (Robbie's office computer)
 
-~/data/mortality/US/state (on Robbie office computer. Ask if you need access.)
+~/data/mortality/US/state/raw/ (on Robbie office computer. Ask if you need access.)
 
 - 1959-2004: /NBER
 - 2005-onwards: individual year folders e.g., 1999/
@@ -25,6 +25,8 @@ GitHub repo: https://github.com/sparklabnyc/us_national_mortality_processing_202
 
 https://github.com/sparklabnyc/us_national_mortality_processing_2025/
 
-### Location of processed files
+##  Location of processed mortality files
 
-XX
+### Local (Robbie's office computer)
+
+~/data/mortality/US/state/processed/race/ (on Robbie office computer. Ask if you need access.) (Need to change to make more general e.g., ~/data/mortality/US/state/processed/YEAR/
