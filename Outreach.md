@@ -22,7 +22,7 @@ If you have questions about using or citing our work, or encounter any problems 
 
 ## Getting Involved
 
-**Research Collaborations**
+### Research Collaborations
 
 We welcome collaborations with other researchers, institutions, and community organizations. If you are interested in working together on a project, sharing data and methods, or developing research questions, we would love to hear from you.
 
@@ -32,16 +32,16 @@ We welcome collaborations with other researchers, institutions, and community or
 - Reach out with a proposal or idea
 - We are happy to discuss opportunities 
 
-**Student and Volunteer Opportunities**
+### Student and Volunteer Opportunities
 
 We offer opportunities for students, interns, and volunteers to contribute to our research
 
-To get started: 
+**To get started:** 
 - Check our [Lab Members Page](https://sparklabnyc.github.io/site/the_team.html) for current openings
 - Read our [onboarding page](https://github.com/sparklabnyc/resources/wiki/Onboarding) for more details and the process
  - Send a email with your CV and statement of intrest for inquiries
 
-**Community Engagement**
+### Community Engagement
 
 We aim to make our research accessible and impactful for the communities we serve. This includes working closely with community leaders, advocacy groups, and local local legislative to ensure our work addresses real-world challenges.
 
