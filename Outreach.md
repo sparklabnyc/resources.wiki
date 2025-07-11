@@ -1,6 +1,12 @@
-## Community Events
+## Upcoming Community Events
 
-TBC
+July:
+
+August:
+
+September:
+
+**Stay Updated:** Follow our website and socials for upcoming events, or contact us if you'd like to co-host a event with us
 
 ## Open Source 
 We are committed to collaboration. Many of our research studies, code, and datasets are made publicly available to promote transparency and reproducibility.
@@ -18,7 +24,13 @@ If you have questions about using or citing our work, or encounter any problems 
 
 **Research Collaborations**
 
-TBC
+We welcome collaborations with other researchers, institutions, and community organizations. If you are interested in working together on a project, sharing data and methods, or developing research questions, we would love to hear from you.
+
+**How to Collaborate:**
+
+- Review our current projects and publications 
+- Reach out with a proposal or idea
+- We are happy to discuss opportunities 
 
 **Student and Volunteer Opportunities**
 
@@ -31,7 +43,13 @@ To get started:
 
 **Community Engagement**
 
-TBC
+We aim to make our research accessible and impactful for the communities we serve. This includes working closely with community leaders, advocacy groups, and local local legislative to ensure our work addresses real-world challenges.
+
+**Get Involved:**
+
+- Suggest topics and question for our research
+- Invite us to speak at your organization or event
+- Partner with us on outreach and educational initiatives
 
 ## Contact
 
