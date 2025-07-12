@@ -29,4 +29,5 @@ Use this page as a quick reference for good practices and the process of approac
 - [Computing and Coding Resources](https://github.com/sparklabnyc/resources/wiki/Resources)
 - [Reading and Learning](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning)
 - [Project Proposal](https://github.com/sparklabnyc/resources/wiki/Project-Proposal)
+- [Research Basics](Research-Basics)
 
