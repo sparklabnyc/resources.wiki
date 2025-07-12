@@ -16,7 +16,15 @@ As a member of Spark Lab NYC, you are expected to:
 - Provide supportive mentorships - You will have a mentor to guide you in your research 
 
 ### Mentorship & Professional Development
-TBC
+At SPARK Lab NYC, we believe that strong mentorship and meaningful professional development are at the heart of good science and a healthy lab culture.
+
+We encourage:
+- Regular check-ins with your mentor or PI
+- Clear goal setting for your projects
+- Space for honest discussions about challenges, progress, and future directions
+
+In addition to mentorship, we encourage lab members to build skills that go beyond research. We believe good science should make a difference. Not just in journals, but in people’s lives. We support you in interacting with the public to advance your work.
+ 
 
 ### Lab Culture Principles
 - Ask Questions
