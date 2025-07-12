@@ -11,6 +11,9 @@
    - [Lab meetings](Lab-meetings)
    - [Practicalities](Practicalities)
 - [Research](Research)
+  - [Research Basics](Research-Basics)
+    - [Filler]()
+    - [Filler]()
   - [Mortality data](Mortality-data)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
     - [Bayesian models in numpyro](Bayesian-models-in-numpyro)
@@ -26,7 +29,7 @@
    - [Coding resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#coding)
 - Courses and training
    - [Reading and learning](Reading-and-learning)
-   - [Research Basics](Research-Standards)
+   - [Research Standards](Research-Standards)
    - [Resources](Resources)
 - Lab infrastructure and resources
    - [Ethics and IRB](Ethics-and-IRB)
