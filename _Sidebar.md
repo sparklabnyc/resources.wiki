@@ -11,7 +11,7 @@
    - [Lab meetings](Lab-meetings)
    - [Practicalities](Practicalities)
 - [Research](Research)
-  - [Research Basics](Research-Basics)
+  - Research Basics
     - [Reproducible Research]()
     - [Project Design ]()
     - [Data Management]()
