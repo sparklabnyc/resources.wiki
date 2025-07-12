@@ -3,7 +3,7 @@
    - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
    - [Projects](About-the-lab#Projects)
    - [Research Themes](Research-Themes)
-   - PhD student milestones
+   - [PhD student milestones](milestones)
    - [Publications](https://sparklabnyc.github.io/site/publications.html)
    - [Lab Activities](https://sparklabnyc.github.io/site/lab_activities.html)
 - [Onboarding](Onboarding)
