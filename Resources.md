@@ -18,12 +18,12 @@
 - [CS50's Introduction to programming with Python](https://pll.harvard.edu/course/cs50s-introduction-programming-python)
 
 ## Research Methods
-- (An Introduction to Statistical Learning)[https://www.statlearning.com/]
-- (Any Stats Textbook by Andy Field/ Discovr)[https://www.discovr.rocks/]
-- (Practical Statistics for Data Scientists)[http://103.203.175.90:81/fdScript/RootOfEBooks/E%20Book%20collection%20-%202023%20-%20E/CSE%20ITAIDSML/Practical_Statistics_for_Data_Scientist_by_Peter_Bruce,_Andrew_Bruce.pdf]
-- (The Craft of Research [https://press.uchicago.edu/ucp/books/book/chicago/C/bo215874008.html#:~:text=educators%20Wayne%20C.-,Booth%2C%20Gregory%20G.,those%20arguments%20effectively%20to%20others.]
-- (Understanding Research Methods(Coursera))[https://www.coursera.org/learn/research-methods]
-- (The Turing Way(I Highly Recommend This for Beginners))[https://book.the-turing-way.org/]
+- [An Introduction to Statistical Learning](https://www.statlearning.com/)
+- [Any Stats Textbook by Andy Field/ Discovr](https://www.discovr.rocks/)
+- [Practical Statistics for Data Scientists](http://103.203.175.90:81/fdScript/RootOfEBooks/E%20Book%20collection%20-%202023%20-%20E/CSE%20ITAIDSML/Practical_Statistics_for_Data_Scientist_by_Peter_Bruce,_Andrew_Bruce.pdf)
+- [The Craft of Research](https://press.uchicago.edu/ucp/books/book/chicago/C/bo215874008.html#:~:text=educators%20Wayne%20C.-,Booth%2C%20Gregory%20G.,those%20arguments%20effectively%20to%20others.)
+- [Understanding Research Methods(Coursera)](https://www.coursera.org/learn/research-methods)
+- [The Turing Way (I Highly Recommend This for Beginners)](https://book.the-turing-way.org/)
 
 ## Academic Writing
 TBC
