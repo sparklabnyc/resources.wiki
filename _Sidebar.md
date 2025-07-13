@@ -17,7 +17,7 @@
     - [Data Analysis and Visualization]()
     - [Documentation]()
     - [Publishing and Presenting]()
-  - [Mortality data](Mortality-data)
+  - [US mortality and population data](US-mortality-and-population-data)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
     - [Bayesian models in numpyro](Bayesian-models-in-numpyro)
     - [Postprocessing model estimates](Postprocessing-model-estimates)
