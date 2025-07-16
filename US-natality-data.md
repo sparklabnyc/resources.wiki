@@ -8,8 +8,7 @@ https://github.com/sparklabnyc/nchs_natality_process_2024.git
 
 ~/data/natality/US/state/raw/ (on Robbie office computer. Ask if you need access.)
 
-- 1959-2004: /NBER
-- 2005-onwards: individual year folders e.g., 1999/
+- 1999-2023: individual year folders e.g., 1999/
 
 ### In SPARK Lab NYC
 
