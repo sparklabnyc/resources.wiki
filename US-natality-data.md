@@ -21,6 +21,7 @@ Not allowed on any GitHub repos on SPARK LAB NYC GitHub
 ~/data/natality/US/state/raw/ (on Robbie office computer. Ask if you need access.)
 
 - 1999-2023: individual year folders e.g., 1999/
+- e.g., NATL1999US.AllCnty.txt.processed.dta
 
 ### In SPARK Lab NYC
 
