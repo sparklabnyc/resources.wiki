@@ -18,6 +18,10 @@ Not allowed on any GitHub repos on SPARK LAB NYC GitHub
 
 ### Local (Robbie's office computer)
 
+~/data/natality/US/state/raw/ (on Robbie office computer. Ask if you need access.)
+
+- 1999-2023: individual year folders e.g., 1999/
+
 ### In SPARK Lab NYC
 
 Not allowed on any GitHub repos on SPARK LAB NYC GitHub
