@@ -18,6 +18,7 @@
     - [Documentation]()
     - [Publishing and Presenting]()
   - [US mortality and population data](US-mortality-and-population-data)
+  - [US natality data](US-natality-data)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
     - [Bayesian models in numpyro](Bayesian-models-in-numpyro)
     - [Postprocessing model estimates](Postprocessing-model-estimates)
