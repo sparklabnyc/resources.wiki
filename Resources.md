@@ -23,7 +23,7 @@
 - [Practical Statistics for Data Scientists](http://103.203.175.90:81/fdScript/RootOfEBooks/E%20Book%20collection%20-%202023%20-%20E/CSE%20ITAIDSML/Practical_Statistics_for_Data_Scientist_by_Peter_Bruce,_Andrew_Bruce.pdf)
 - [The Craft of Research](https://press.uchicago.edu/ucp/books/book/chicago/C/bo215874008.html#:~:text=educators%20Wayne%20C.-,Booth%2C%20Gregory%20G.,those%20arguments%20effectively%20to%20others.)
 - [Understanding Research Methods(Coursera)](https://www.coursera.org/learn/research-methods)
-- [The Turing Way](https://book.the-turing-way.org/) (I Highly Recommend This for Beginners)]
+- [The Turing Way](https://book.the-turing-way.org/) (I Highly Recommend This for Beginners)
 
 ## Academic Writing
 - [Writing research papers with Nature Classes](https://masterclasses.nature.com/)
