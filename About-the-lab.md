@@ -100,7 +100,119 @@ _[Data and code availability](https://github.com/rmp15/temperature_alcohol_subst
 
 **Short-term excess mortality following tropical cyclones in the United States**   
 [Parks RM, Kontis V, Anderson GB, Baldwin JW, Danaei G, Toumi R, Dominici F, Ezzati M, Kioumourtzoglou MA. (2023). Short-term excess mortality following tropical cyclones in the United States Science Advances](https://www.science.org/doi/10.1126/sciadv.adg6633)   
-_[Data and code availability](https://github.com/rmp15/tropical_cyclones_excess_deaths_science_advances)_     
+_[Data and code availability](https://github.com/rmp15/tropical_cyclones_excess_deaths_science_advances)_   
+
+**Exploring Relevant Time Windows in the Association Between PM2.5 Exposure and Amyotrophic Lateral Sclerosis: A Case-Control Study in Denmark**   
+[Nunez Y, Balalian A, Parks RM, He M, Hansen J, Raaschou-Nielsen O, Ketzel M, Khan J, Brandt J, Vermeulen R, Peters S, Goldsmith J, Re DB, Weisskopf MG, Kioumourtzoglou MA. (2023). Exploring Relevant Time Windows in the Association Between PM2.5 Exposure and Amyotrophic Lateral Sclerosis: A Case-Control Study in Denmark, American Journal of Epidemiology](https://academic.oup.com/aje/article/192/9/1499/7135818?login=false)   
+_[Data availability](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/aje/192/9/10.1093_aje_kwad099/3/web_material_kwad099.pdf?Expires=1756081890&Signature=SNiiWUtMpdgzJo-PgrMohBwXrPacASPWUJWaVLnO1Qru61CWoo2lbYC8Yfomgi1gm6D9fjx1i0qzAKWm5MptRaP5DBsLoO-pwBaV9Ejs-WGhfDiDViV6FNh00gOj46HnLUYJj8hj8XM6qpLIEd31uEkBKGhbsLy5sIeK01daS~65OGwUk4mKg1xGVm3rE71R0GzcKIhCMJMVhjTjBG69wX88oviXsaxtsog6LeFW4U6UUSRGgBC7h1N8XPlLQD3c84pQ4usEX6QYycO-uQOn0tOv5SFFl-opvCLuVc1ij3yvrSbfpOc7s4t9fi4Ky2oGGowhJLaIBN~SfYEZs-qcSw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)_   
+
+**Excess Injury Mortality in Washington State During the 2021 Heat Wave**   
+[Casey JA, Parks RM, Bruckner TA, Unwin HJT, Gemmill A, Catalano Ralph (2023). Excess Injury Mortality in Washington State During the 2021 Heat Wave, American Journal of Public Health](https://ajph.aphapublications.org/doi/abs/10.2105/AJPH.2023.307269)   
+_[Data availability](https://wonder.cdc.gov/ucd-icd10.html)_   
+
+**Assessment of COVID-19 as the Underlying Cause of Death Among Children and Young People Aged 0 to 19 Years in the US**   
+[Flaxman S, Whittaker C, Semenova E, Rashid T, Parks RM, Blenkinsop A, Unwin HJT, Mishra S, Bhatt S, Gurdasani D, Ratmann O (2023). Assessment of COVID-19 as the Underlying Cause of Death Among Children and Young People Aged 0 to 19 Years in the US, JAMA Network Open 2022](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2800816)   
+_[Data and code availability](https://cdn.jamanetwork.com/ama/content_public/journal/jamanetworkopen/939059/zoi221514supp2_prod_1674058872.48664.pdf?Expires=1755613382&Signature=c7qh85rUnR7dRLWXCU8ZQNPmEmJxttxlOR9xQzR8FZHxIpN2M8THicmhOXKMuvnoQpPdZne0sYdZRlSmoMpC7dZHYgjhg7-sO4N8v7f9lD1~1u9fvPmMeTvxfn4MnQRA4qi2DiQ6Wz0MWwSbksVftv3iEfPvQ00uCB5BTpkYUa-Q2hieWmQ~oVMeBBzSsd-Fs1MInUpkNSmiGj6YpaOfONTACG8VJ4mlZkaFlTAfIlT9YXrglexbDOIuilzt8GNW~gBMhS-f2iNkR5f6GBaEWI2GKv335Noz8aTHFHfENx-NCZor26xA0AazoZM8F4qwUCFOPpktSmEO4XsWUxtjCA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)_   
+
+
+### 2022
+
+**Invited Perspective: Uncovering the Hidden Burden of Tropical Cyclones on Public Health Locally and Worldwide**   
+[Parks RM, Guinto RR (2022). Invited Perspective: Uncovering the Hidden Burden of Tropical Cyclones on Public Health Locally and Worldwide, Environmental Health Perspectives](https://ehp.niehs.nih.gov/doi/full/10.1289/EHP12241)   
+
+**Estimates of excess mortality for the five Nordic countries during the COVID-19 pandemic 2020−2021**   
+[Kepp KP, Bjork JP, Kontis V, Parks RM, Baek KT, Lallukka T (2022). Estimates of excess mortality for the five Nordic countries during the Covid-19 pandemic 2020-2021, International Journal of Epidemiology](https://academic.oup.com/ije/article/51/6/1722/6798817?login=false#379089278)   
+_[Data availability](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/ije/51/6/10.1093_ije_dyac204/2/dyac204_supplementary_data.pdf?Expires=1756083311&Signature=M73o7GgqC9GYSj6yqiGCgM1hbWBUdGvmBxuQR84Yn6vEM88vacyWB4NlltU82zKkp-KB9-fxkOKgJBaXXBrVmpoiqCZyJO9pjxBHeSjw2lazJ6cthCQm5MvZ25AuIwVMpr47XkzLeV1oIHIVozOn1AutPl2yifthTlDShKNyW6~ToibO1xeO6Au-xsOqxGruquJWDdiBnKTb-doRUGb2QvFJPLAOMQQtE1cJesc2ZA8pZgJdxc0KkDyVfdJv7jVTbig5JW9OdNc2-G2D8U6VhjT3dfUNkOqdRpVJZGAUGvk8h0fjOHVEfJxtHuJ~TWu9qvIT1sZ1dBenSG6wawRqeQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)_   
+_[Code availability](https://github.com/dkobak/excess-mortality)_
+
+**Long-term Traffic-related Air Pollutant Exposure and Amyotrophic Lateral Sclerosis Diagnosis in Denmark: A Bayesian Hierarchical Analysis**   
+[Parks RM, Nunez Y, Balalian A, Gibson EA, Hansen J, Raaschou-Nielsen O, Ketzel M, Khan J, Brandt J, Vermeulen R, Peters S, Goldsmith J, Re DB, Weisskopf MG, Kioumourtzoglou MA (2022). Long-term traffic-related air pollutant exposure and amyotrophic lateral sclerosis diagnosis in Denmark: A Bayesian hierarchical analysis, Epidemiology](https://journals.lww.com/epidem/abstract/2022/11000/long_term_traffic_related_air_pollutant_exposure.1.aspx)   
+_[Data availability](https://pmc.ncbi.nlm.nih.gov/articles/instance/9560992/bin/NIHMS1825981-supplement-Supplemental_Digital_Content.pdf)_   
+_[Code availability](https://github.com/rmp15/traffic_air_pollutants_als_denmark_epidemiology_2022)_
+
+**Ambient temperature and risk of urinary tract infection in California: A time-stratified case-crossover study using electronic health records**   
+[Elser H, Rowland ST, Tartof SY, Parks RM, Bruxvoort K, Morello-Frosch R, Robinson SC, Pressman AR, Wei RX, Casey JA (2022). Ambient temperature and risk of urinary tract infection in California: A time-stratified case-crossover study using electronic health records, Environment International](https://www.sciencedirect.com/science/article/pii/S0160412022002306)   
+_[Data availability](https://ars.els-cdn.com/content/image/1-s2.0-S0160412022002306-mmc1.docx)_
+_[code availability](https://github.com/s-rowland/DailyTemp-UTI)_
+
+**Mental health and Climate Change: Policy Brief**   
+[WHO (2022). Mental health and Climate Change: Policy Brief, WHO](https://www.who.int/publications/i/item/9789240045125)   
+_[Data availability](https://iris.who.int/bitstream/handle/10665/354104/9789240045125-eng.pdf?sequence=1)_   
+
+**Association of Tropical Cyclones With County-Level Mortality in the US**   
+[Parks RM, Benavides J, Anderson GB, Nethery RC, Navas-Acien A, Dominici F, Ezzati M, Kioumourtzoglou MA (2022). Association of Tropical Cyclones With County-Level Mortality in the US (with editorial), JAMA](https://jamanetwork.com/journals/jama/fullarticle/2789661)   
+_[Data and code availability](https://github.com/rmp15/tropical_cyclones_mortality_jama)_   
+
+**Lessons learned and lessons missed: impact of the coronavirus disease 2019 (COVID-19) pandemic on all-cause mortality in 40 industrialised countries and US states prior to mass vaccination**   
+[Kontis V, Bennett JE, Parks RM, Rashid T, Pearson-Stuttard J, Asaria P, Zhou B, Guillot M, Mathers CD, Khang Y, McKee M, Ezzati M (2021). Lessons learned and lessons missed: Impact of the Covid-19 pandemic on all-cause mortality in 40 industrialised countries prior to mass vaccination, Wellcome Open Research 2021](https://wellcomeopenresearch.org/articles/6-279)   
+_[Data and code availability](https://zenodo.org/records/5535829)_   
+
+### 2021
+
+**Integrated causal-predictive machine learning models for tropical cyclone epidemiology**   
+[Nethery RC, Katz-Christy N, Kioumourtzoglou MA, Parks RM, Schumacher A, Anderson GB (2021). Integrated causal-predictive machine learning models for tropical cyclone epidemiology, Biostatistics](https://ehp.niehs.nih.gov/doi/full/10.1289/EHP12241)   
+_[Data availability](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/biostatistics/24/2/10.1093_biostatistics_kxab047/4/kxab047_supplementary_data.pdf?Expires=1756152136&Signature=Q-TIvIrKpPbyKHG7wNYItK8UzJHYHpJa9kR1hJfCURZyCs5yvwUuw5JrVkAoPswHrGKEOvxwz8jUdfR8n06iAxjTlUKAWQZ~bsRGyNuwWR6gYf9uIXtrXZRflpNvsvOrG6gsBjPLAS3Upj9hYw8lhtGfQBAc6GN-GO1dN21-S4-4RUtyLnrIiDksnwF3xdmeL3SYt7iOCvcxf0U~upEj18rRNfbIB1T0bk0EMpdHfPaxGXIvsdvvJB5JF~OZN6DRhorOledrMm7AIi8Nptx0SrKLmEt-HFKoOEDQdBvt9zaMqCN91WSHLUkAmo5QrcO7vwhHLcxQ89hnGBSRWG~D6w__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)_
+_[code availability](https://github.com/rachelnethery/cyclones_icpm)_ 
+
+**Compounding Risks Caused by Heat Exposure and COVID-19 in New York City: A Review of Policies, Tools, and Pilot Survey Results**   
+[Bock J, Srivastava P, Jessel S, Klopp JM, Parks RM (2021). Heat vulnerability in New York City during COVID-19: A review of policies, tools and pilot survey results (with NIH NIEHS Disaster Research Response (DR2) Resources Portal resources page), Journal of Extreme Events](https://academic.oup.com/ije/article/51/6/1722/6798817?login=false#379089278)   
+
+**Compound risks and complex emergencies require new approaches to preparedness**   
+[Kruczkiewicz A, Klopp J, Fisher J, Mason S, McClain S, Sheekh NM, Moss R, Parks RM, Braneon C (2021). Compound risks and complex emergencies require new approaches to preparedness, PNAS](https://journals.lww.com/epidem/abstract/2022/11000/long_term_traffic_related_air_pollutant_exposure.1.aspx)   
+_[Data availability](https://pmc.ncbi.nlm.nih.gov/articles/instance/8609500/bin/NIHMS1699627-supplement-1.docx)_   
+
+**The association between ambient temperature variability and myocardial infarction in a New York-State-based case-crossover study: An examination of different variability metrics**   
+[Rowland ST, Parks RM, Boehme AK, Goldsmith J, Rush J, Just AC, Kioumourtzoglou MA (2021). The Association Between Ambient Temperature Variability and Myocardial Infarction in a New York-State-Based Case-Crossover Study: an Examination of Different Variability Metrics, Environmental Research](https://www.sciencedirect.com/science/article/pii/S0160412022002306)   
+_[Data and code availability](https://github.com/s-rowland/TempVar_MI)_   
+
+**Anomalously warm weather and acute care visits in patients with multiple sclerosis: A retrospective study of privately insured individuals in the US**   
+[Elser H, Parks RM, Moghavem N, Kiang MV, Bozinov N, Henderson VW, Rehkopf DH, Casey JA (2021). Anomalously warm weather and acute care visits in patients with multiple sclerosis: A retrospective study of privately insured individuals in the US, PLoS Medicine](https://www.who.int/publications/i/item/9789240045125)   
+_Data availability: contact phsdatacore@stanford.edu_  
+
+**Tropical cyclone exposure is associated with increased hospitalization rates in older adults**   
+[Parks RM, Anderson GB, Nethery RC, Navas-Acien A, Dominici F, Kioumourtzoglou MA (2021). Tropical cyclone exposure is associated with increased hospitalization rates in older adults, Nature Communications](https://www.nature.com/articles/s41467-021-21777-1)   
+_[Data and code availability](https://github.com/rmp15/tropical_cyclones_hospitalizations_nat_comms)_   
+
+**Nationwide Study of Short-term Exposure to Fine Particulate Matter and Cardiovascular Hospitalizations Among Medicaid Enrollees**   
+[deSouza P, Braun D, Parks RM, Schwartz J, Dominici F, Kioumourtzoglou MA (2021). Nationwide Study of Short-Term Exposure to Fine Particulate Matter and Cardiovascular Hospitalizations among Medicaid Enrollees, Epidemiology](https://journals.lww.com/epidem/Abstract/2021/01000/Nationwide_Study_of_Short_term_Exposure_to_Fine.2.aspx)   
+_[Data and code availability](https://github.com/vkontis/excess_mortality/tree/pub2)_   
+
+### 2020 - 2016
+
+**Magnitude, demographics and dynamics of the effect of the first wave of the COVID-19 pandemic on all-cause mortality in 21 industrialized countries**   
+[Kontis V, Bennett JE, Rashid T, Parks RM, Pearson-Stuttard J, Guillot M, Asaria P, Zhou B, Battaglini M, Corsetti G, McKee M, Di Cesare M, Mathers C, Ezzati M (2020). Magnitude, demographics and dynamics of the effect of the first wave of the COVID-19 pandemic on all-cause mortality in 21 industrialized countries, Nature Medicine](https://www.nature.com/articles/s41591-020-1112-0)   
+_[Data and code availability](https://www.nature.com/articles/s41591-020-1112-0#data-availability)_   
+
+**The hidden burden of pandemics, climate change and migration on mental health**   
+[Parks RM, Thalheimer L (2020). The hidden burden of pandemics, climate change and migration on mental health, UN International Organization for Migration (IOM) thematic series on health](https://environmentalmigration.iom.int/blogs/hidden-burden-pandemics-climate-change-and-migration-mental-health)    
+
+**Age- and sex-specific total mortality impacts of the early weeks of the Covid-19 pandemic in England and Wales: Application of a Bayesian model ensemble to mortality statistics**   
+[Kontis V, Bennett JE, Parks RM, Rashid T, Pearson-Stuttard J, Asaria P, Guillot M, Blangiardo M, Ezzati M (2020). Age and sex-specific total mortality impacts of the early weeks of the Covid-19 pandemic in England and Wales: Application of a Bayesian model ensemble to mortality statistics, MedrXiv (preprint)](https://www.medrxiv.org/content/10.1101/2020.05.20.20107680v1)   
+_[Data and code availability](https://www.medrxiv.org/node/82577.external-links.html#page)_  
+
+**Vital Signs - Health security in South Africa**   
+[Parks RM, McLaren M, Rivett U, Thomson M (2020). Vital signs: health security in South Africa. Chapter 5: climate, drought, food and health, Brenthurst Foundation, Oppenheimer & Sons](https://www.thebrenthurstfoundation.org/books/vital-signs-health-security-in-south-africa/)   
+_[Data and code availability](https://www.tandfonline.com/doi/figure/10.1080/10220461.2020.1809510?scroll=top&needAccess=true)_  
+
+**Anomalously warm temperatures are associated with increased injury deaths**   
+[Parks RM, Bennett JE, Tamura-Wicks H, Kontis V, Toumi R, Ezzati M (2020). Anomalously warm temperatures are associated with increased injury deaths, Nature Medicine](https://www.nature.com/articles/s41591-019-0721-y)   
+_[Data and code availability](https://www.nature.com/articles/s41591-019-0721-y#data-availability)_  
+
+**Particulate matter air pollution and national and county life expectancy loss in the USA: A spatiotemporal analysis**   
+[Bennett JE, Tamura-Wicks H, Parks RM, Burnett RT, Pope CA III, Bechle MJ, Marshall JD, Danaei G, Ezzati M (2019). National and county life expectancy loss associated with particulate matter pollution in the USA: a spatiotemporal analysis, PLoS Medicine](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002856)   
+_[Data availability_1](https://www.caces.us/data)_ 
+_[Data availability_2](https://www.cdc.gov/nchs/nvss/nvss-restricted-data.htm)_ 
+_[Code availability](http://www.globalenvhealth.org/)_ 
+
+**Experiences and lessons in managing water from Cape Town**   
+[Parks RM, McLaren M, Toumi R, Rivett U (2019). Experiences and lessons in managing water from Cape Town, Grantham Briefing Papers](https://www.imperial.ac.uk/grantham/publications/briefing-papers/experiences-and-lessons-in-managing-water-from-cape-town.php)   
+
+**National and regional seasonal dynamics of all-cause and cause-specific mortality in the USA from 1980 to 2016**   
+[Parks RM, Bennett JE, Foreman KJ, Toumi R, Ezzati M (2018). National and regional seasonal dynamics of all-cause and cause-specific mortality in the USA from 1980 to 2016, eLife](https://elifesciences.org/articles/35500)   
+_[Data availability](https://elifesciences.org/articles/35500/figures#content)_  
+
+**Weather, climate and health**   
+[Parks RM (2016). Weather, climate and health, Weather](https://rmets.onlinelibrary.wiley.com/doi/10.1002/wea.2752)     
 
 &nbsp;  
 
