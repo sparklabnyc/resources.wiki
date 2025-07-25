@@ -20,7 +20,7 @@ It should usually cover:
 7. Rough estimated Timeline
 8. Support or Funding (Optional if you need funding or help with the project)
 
-### You should reach our to the PI or your mentor to confirm the project and the feasibility 
+### You should reach out to the PI or your mentor to confirm the project and the feasibility 
 
 
 
