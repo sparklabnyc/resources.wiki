@@ -12,7 +12,7 @@
 - [Research](Research)
   - Research Basics
     - [Reproducible Research](Reproducible-Research)
-      - [Code Reproducibility](Reproducible-Research#Code-and-Data-Reproducibility)
+      - [Code Reproducibility](Reproducible-Research#Code-Reproducibility)
     - [Project Design](Project-Design)
     - [Data Management](Data-Management)
     - [Data Analysis and Visualization](Data-Analysis-and-Visualization)
