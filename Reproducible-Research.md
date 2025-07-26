@@ -48,8 +48,33 @@ The work of many contributors in the group needs to be managed into a single set
 
 Version control is essential for collaborative projects where many people work on the same data or code at the same time and build on each other’s work. With a version control system, the changes made by different people can be tracked and often merged automatically, saving a significant amount of manual effort. Your findings will be easier to reproduce and build upon. Additionally, version control hosting services like GitHub, GitLab, and others offer structured ways to communicate and collaborate, such as through pull requests, code reviews, and issues.
 
-## Code Reproducibility
-[ToDo: Modeled after https://github.com/sparklabnyc/usa_floods_mortality_2024](https://github.com/sparklabnyc/usa_floods_mortality_2024)
+## Code Reproducibility 
+
+### Introduction
+
+
+### Reproducible Environments
+
+
+### Code
+
+
+### Data
+
+
+### Documentation and Notes
+
+
+### ReadMe
+
+
+### Directory
+
+
+### Best Practices
+
+
+## [Code Reproducibility Exemplar](https://github.com/sparklabnyc/usa_floods_mortality_2024)
 
 TBC
 
