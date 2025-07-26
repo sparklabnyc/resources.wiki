@@ -48,7 +48,7 @@ The work of many contributors in the group needs to be managed into a single set
 
 Version control is essential for collaborative projects where many people work on the same data or code at the same time and build on each other’s work. With a version control system, the changes made by different people can be tracked and often merged automatically, saving a significant amount of manual effort. Your findings will be easier to reproduce and build upon. Additionally, version control hosting services like GitHub, GitLab, and others offer structured ways to communicate and collaborate, such as through pull requests, code reviews, and issues.
 
-## Code and Data Reproducibility
+## Code Reproducibility
 [ToDo: Modeled after https://github.com/sparklabnyc/usa_floods_mortality_2024](https://github.com/sparklabnyc/usa_floods_mortality_2024)
 
 TBC
@@ -73,7 +73,11 @@ Licensing governs the legal use of intellectual property, including:
 | **Copyleft**      | Allows users to freely use, modify, and distribute the software, as well as any derivative works, but with the condition that these freedoms are preserved in any redistributed versions |
 | **Restrictive**   | Limits reuse for specific purposes only (e.g., non-commercial, research only). |
 
-For Stored Data and Code, you can place a LICENSE file in your GitHub repo
+For Stored Data and Code, you can place a LICENSE file in your GitHub repo.
 
 ## Citations and Attribution
 Citations and attribution are crucial in academic and research settings for acknowledging the intellectual contributions of others. 
+
+In reproducible research, citations and attribution are very critical. Providing proper attribution allows all contributors to receive appropriate credit and allows for greater transparency. It allows others to build on your work and verify the findings. 
+
+To do so, use licenses that require attribution and acknowledge the work of contributors, use automatic citation managers such as Zotero to cite, and provide all research objects.
