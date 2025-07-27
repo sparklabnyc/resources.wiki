@@ -79,16 +79,177 @@ invisible(lapply(list.of.packages, require, character.only = TRUE, quietly=TRUE)
 
 #devtools::install_github("wmurphyrd/fiftystater")
 ```
-This is a decent example of a reproducible environment, which automatically checks for and installs the required R packages used for the program. This allows anyone running the code to have the same execution environment
+This is a decent example of a reproducible environment, which automatically checks for and installs the required R packages used for the program. This allows anyone running the code to have the same execution environment (In this case only if the libraries are available)
 
 ### Code
-TBC
+
+For Code Reproducibility, the code should be clearly presented and combined with comments that could help users understand the role of that chunk in the program to get the output
+
+Take an example from [usa_floods_mortality_2024/02_code/2a_data_prep
+/a_00_process_nchs_mortality.R](https://github.com/sparklabnyc/usa_floods_mortality_2024/blob/main/02_code/2a_data_prep/a_00_process_nchs_mortality.R) the code below has each chunk clearly labeled so that users can understand what exactly the code does.  
+
+```md 
+rm(list = ls())
+#0a.Declare root directory, folder location and load essential stuff
+project.folder = paste0(print(here::here()),'/')
+source(paste0(project.folder,'create_folder_structure.R'))
+source(paste0(functions.folder,'script_initiate.R'))
+
+#1a.Load flood and temperature data 
+flood_data <- read_csv(paste0(exposure.data.folder, "flood_pop_data_by_thresh_type.csv")) |> #flood_pop_data_by_thresh_overall
+  dplyr::select(c(year,month,geoid,dfo_began,dfo_id,state,flood_cat,n,expo_type,expo_threshold,flood_cat,flood_occur)) |> 
+  mutate(fips = geoid)
+temp_data <- read_csv(paste0(exposure.data.folder, "median_max_temp_fips_month_year.csv")) %>% 
+  dplyr::select(-c(meteo_var, med_temp)) %>% 
+  mutate_at(c("month"), as.numeric)
+
+#1b.Set categories to iterate over
+expo_types <- c("pop_expo")
+expo_thresholds <- c("any", "1_pert","25_pert", "50_pert", "75_pert")
+
+#1c.Generate dataset of all possible fips, year, month combinations 
+year <- c(2001:2018)
+month <- c(1:12)
+fips <- c(unique(flood_data$fips))
+flood_lag_grid <- expand_grid(year, month, fips)
+
+#2.Run function to add lags
+flood_with_lags <- create_flood_lags(expo_types, expo_thresholds)
+colMeans(is.na(flood_with_lags))
+n_distinct(flood_with_lags$dfo_id)
+
+flood_data_with_lags_temp <- flood_with_lags %>% 
+  mutate_at("fips", as.character) %>% 
+  mutate_at("month", as.numeric) %>% 
+  left_join(temp_data) %>% 
+  filter(!is.na(max_mean_temp))
+colMeans(is.na(flood_data_with_lags_temp))
+n_distinct(flood_data_with_lags_temp$dfo_id)
+
+flood_data_with_lags_temp %>% 
+  write_csv(paste0(exposure.data.folder, "flood_pop_data_with_lags_.csv"))
+```
+
+The code should also include notes that explain what the code does and why. It should be able to explain the thought process for that code. The code could also provide details such as when to run or when not to run, as seen below.
+
+```md
+
+#1.Set groups for model comparison; can make this iterative, but seems unnecessary 
+#as we aren't trying to find the marginally best fitting model for each specific model. We want to identify the best
+#fitting model that works for all subgroups and subcauses - for this reason, stick with 'overall' and 'any'. 
+subcauses <- causes[1]
+subgroups <- "overall"
+types <- 'pop_expo'
+thresholds <- 'any'
+```
+
+```md
+
+#1.DO NOT RUN in this project: Load and join year-specific monthly population data from Robbie Parks' CDC
+#Monthly Population Inference project. File structure and data are from his project. 
+dat_all = data.frame()
+for(year_selected in years_analysis){
+  dat_year <- read_csv(paste0(population.5year.processed.folder, 'vintage_2020/pop_monthly_5_year_age_groups_',year_selected,'.csv'))
+  dat_all <- data.table::rbindlist(list(dat_all, dat_year))
+  rm(dat_year)
+}
+```
+
+Moreover, we can add a short code snippet at the end of the code to direct outputs to a designated folder, helping maintain better organization
+
+```md
+
+model_results <- run_model_function_all(groups,expo_types,expo_thresholds,flood_types) |> 
+  rownames_to_column()
+#model_results %>% write_csv(paste0(model.output.folder, "model_results_all_mort_causes.csv"))
+```
+This output code shows a really good example of what well-documented code should be to ensure Reproducibility. Every part of the code should have comments telling the user what that part does for the larger project.
+
+```md
+
+rm(list = ls())
+#0a.Declare root directory, folder location and load essential stuff
+project.folder = paste0(print(here::here()),'/')
+source(paste0(project.folder,'create_folder_structure.R'))
+source(paste0(functions.folder,'script_initiate.R'))
+
+#0a.Load datasets
+model_results_flood_spf <- read_csv(paste0(model.output.folder, "model_results_flood_spf.csv"))
+model_results_non_spf <- read_csv(paste0(model.output.folder, "model_results_non_spf.csv")) %>% 
+  mutate(group = "over_non_spf") 
+
+#1.Join datasets
+overall_results <- bind_rows(model_results_flood_spf, model_results_non_spf)
+
+#2.Load and prepare model output data
+tidy_plot_data <- overall_results %>% 
+  filter(str_detect(rowname, "lag_")) %>% 
+  mutate(across(all_of("rowname"), str_remove,pattern = "\\...*")) %>% 
+  mutate(plot_group = case_when(
+    group == 'overall' ~ 'overall',
+    group == 'over_non_spf' ~ 'overall_non_spf',
+    group %in% c("1","2") ~ 'sex',
+    group %in% c("64", "66") ~ 'age'
+  )) %>% 
+  #mutate(across(where(is.numeric), round,3)) %>%
+  mutate(rowname = case_when(rowname == 'lag_0' ~ '0', 
+                             rowname == 'lag_1' ~ '1', 
+                             rowname == 'lag_2' ~ '2', 
+                             rowname == 'lag_3' ~ '3')) %>% 
+  mutate(flood_cat = case_when(flood_cat == "Snowmelt" ~ "Snowmelt",
+                               flood_cat == "Heavy rain" ~ "Heavy rain",
+                               flood_cat == "Tropical cyclones" ~ "Tropical cyclone",
+                               flood_cat == "Ice jams and dam breaks" ~ "Ice jam or dam break",
+                               flood_cat == "all_floods" ~ "All floods")) 
+
+#2.Set labels, colors, etc. for figures
+sex.labs <- c("Male", "Female")
+causes.labs <- c("Injuries", "Cardiovascular diseases","Respiratory diseases","Cancers", "Infectious and\nparasitic diseases","Neuropsychiatric\nconditions" )
+floodtypes.labs <- c("Heavy rain", "Snowmelt", "Tropical cyclone", "Ice jam or dam break")
+age.labs <- c("Age 0-64", "Age 65+")
+names(sex.labs) <- c("1", "2")
+names(causes.labs) <- c("Injuries", "Cardiovascular diseases","Respiratory diseases","Cancers", "Infectious and parasitic diseases", "Neuropsychiatric conditions")
+names(floodtypes.labs) <- c("Heavy rain", "Snowmelt", "Tropical cyclone", "Ice jam or dam break")
+names(age.labs) <- c("64", "66")
+
+#3a.Set plots to run
+plot_groups <- c("overall_non_spf","overall","sex","age")
+expo_types <- c("pop_expo")
+expo_thresholds <- c("1_pert", "25_pert", "50_pert", "75_pert")
+
+#3b.Make all severity plots
+plot_all_flood_severity(plot_groups, expo_types)
+```
 
 ### Data
-TBC
 
-### Documentation and Notes
-TBC
+Some of the datasets used in this study are sensitive and cannot be shared directly. However, wherever possible, we provide links and references for users to obtain the original data from the appropriate sources. Each dataset should include a short description of its origin and how it is used in the study.
+
+```md
+
+## 1. Data
+1a_exposure_data: flood data from Global Flood Database 
+
+1b_outcome_data: mortality data - only on local computer 
+
+1c_supportive_datasets: files used to help analysis (e.g. population weights, fips-to-state etc.)
+```
+Both raw and processed data should be well-documented. CSV files should contain clearly labeled headers and be logically structured
+
+| Flood cause             | 25th percentile | 50th percentile | 75th percentile |
+|-------------------------|-----------------|------------------|------------------|
+| All floods              | 0.0033          | 0.021            | 0.1142           |
+| Heavy rain              | 0.0029          | 0.0183           | 0.0984           |
+| Tropical cyclone        | 0.0043          | 0.0271           | 0.1287           |
+| Snowmelt                | 0.0066          | 0.0446           | 0.2268           |
+| Ice jam or dam break    | 0.0028          | 0.0161           | 0.1005           |
+
+### Outputs
+Outputs generated by the code should include clear labels and accompanying notes that explain what each figure represents. 
+
+![Figure S2](https://github.com/user-attachments/assets/798e6f34-3ace-4f29-adb5-770e51a265b8)
+
+![Figure S5](https://github.com/user-attachments/assets/7522fae3-2c33-4c35-9739-1e6793328949)
 
 ### README
 A clear README file is essential to code reproducibility. It allows others to understand and explains its purpose within the context of the project. In a README, it should include a brief description of the project and an overview of the program file's function. Additionally, it can provide further information such as data availability and links to related files. It should also offer clear instructions or tips on environment setup and how to reproduce the analysis.
