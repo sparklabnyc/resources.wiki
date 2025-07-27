@@ -18,6 +18,7 @@
     - [Data Analysis and Visualization](Data-Analysis-and-Visualization)
     - [Documentation](Documentation)
     - [Publishing and Presenting](Publishing-and-Presenting)
+  - [Exposure data](exposure-data)
   - [US mortality and population data](US-mortality-and-population-data)
   - [US natality data](US-natality-data)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
