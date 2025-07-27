@@ -10,7 +10,7 @@ TBC
 
 TBC
 
-## Tropical cyclones
+## Tropical cyclones
 
 TBC
 
