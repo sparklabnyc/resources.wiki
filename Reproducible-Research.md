@@ -79,7 +79,14 @@ invisible(lapply(list.of.packages, require, character.only = TRUE, quietly=TRUE)
 
 #devtools::install_github("wmurphyrd/fiftystater")
 ```
-This is a decent example of a reproducible environment, which automatically checks for and installs the required R packages used for the program. This allows anyone running the code to have the same execution environment (In this case only if the libraries are available)
+This is a decent example of a reproducible environment, which automatically checks for and installs the required R packages used for the program. This allows anyone running the code to have the same execution environment (In this case, only if the libraries are available)
+
+There was no guide on how to run the project, so I will provide a simple environment setup guide for newer researchers unfamiliar with RStudio
+
+1. Open RStudio
+2. Go to File, New Project, Version Control, Git, and then paste the URL to clone the project
+3. Save the Repo to your local files and run packages_to_load to set up the environment and dependencies
+4. Run the program and rerun the analysis procedure to get the outputs
 
 ### Code
 
