@@ -1,13 +1,3 @@
-## Upcoming Community Events
-
-July:
-
-August:
-
-September:
-
-**Stay Updated:** Follow our website and socials for upcoming events, or contact us if you'd like to co-host a event with us
-
 ## Open Source 
 We are committed to collaboration. Many of our research studies, code, and datasets are made publicly available to promote transparency and reproducibility.
 
