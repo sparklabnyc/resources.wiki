@@ -1,4 +1,9 @@
-Here is a brief guideline for determining research goals and objectives. Please adapt this to your specific projects; this is a starting point to get you thinking.
+
+## Summary
+
+Here is a brief guideline for determining research goals and objectives. Please adapt this to your specific projects; this is a starting point to get you thinking. A previous acceptable example is found at the bottom of this section. Please use as a template if you wish in a word processing application.
+
+## Steps to create goals
 
 **1. Set Clear Goals**
 * Identify approximately 3 broad goals that you aim to accomplish within a specific timeline, such as a school semester. These should align with your overall research objectives and contribute to your academic or professional advancement. 
@@ -13,3 +18,7 @@ Here is a brief guideline for determining research goals and objectives. Please 
 * Determine which goals and objectives to prioritize over others given their importance and feasibility within the timeframe. Sequence your tasks accordingly. 
 
 Remember to remain flexible in your planning process and be prepared to adapt your goals and objectives if any unexpected challenges or opportunities arise. Regularly review and reassess your goals to ensure they remain achievable.
+
+## Example of successful goals planning
+
+TBC
