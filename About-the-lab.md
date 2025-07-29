@@ -70,8 +70,6 @@ _[Data and code availability](https://github.com/sparklabnyc/temperature_prisons
 **Hazardous heat exposure among incarcerated people in the United States:**     
 [Tuholske C, Lynch VD, Spriggs R, Ahn Y, Raymond C, Nigra AE, Parks RM (2024). Hazardous heat exposure among incarcerated people in the United States. Nature Sustainability](https://www.nature.com/articles/s41893-024-01293-y)  
 _[Data and code availability](https://github.com/sparklabnyc/temperature_prisons_united_states_2024?tab=readme-ov-file)_    
-Ongoing Subprojects:
-* AC Availability in Carceral Facilities 
 
 **Comparing Approximated Heat Stress Measures Across the United States**   
 [Ahn Y, Tuholske C, Parks RM. (2024). Comparing Approximated Heat Stress Measures Across the United States GeoHealth](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023GH000923)   
