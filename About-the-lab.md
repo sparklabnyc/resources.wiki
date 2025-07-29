@@ -12,19 +12,7 @@ Choose open-source. There is always a free alternative. Contribute to an existin
 
 Reproducible science. Where possible, work in the open on GitHub. Make sure everyone can use your code. This is another way of getting your research used.
 
-## Projects  
-
-**Flooding and cause-specific mortality in the United States**  
-[Project Repository](https://github.com/sparklabnyc/usa_floods_mortality_2024)
-
-**Mortality Analysis**    
-[Project Repository](https://github.com/sparklabnyc/nber_mortality_process_2024)     
-
-**ERA5 grids into national and sub-national boundaries worldwide**   
- [Project Repository](https://github.com/sparklabnyc/ERA5-grids-into-national-subnational-boundaries-Worldwide)
-
-
-### Completed projects
+## Completed Projects  
 
 ### 2025
 
