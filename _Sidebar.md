@@ -37,7 +37,7 @@
    - [Reading and learning](Reading-and-learning)
    - [Research Standards](Research-Standards)
    - [Resources](Resources)
-- [Lab infrastructure and resources](Lab-infrastructure-and-resources)
+- Lab infrastructure and resources
    - [Ethics and IRB](Ethics-and-IRB)
       - [IRB and Rascal](Ethics-and-IRB#IRB-and-Rascal)
       - [Code of Conduct](Ethics-and-IRB#Code-of-Conduct)
