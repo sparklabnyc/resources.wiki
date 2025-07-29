@@ -33,7 +33,6 @@
    - [HPC](HPC)
    - [R project template](R-project-setup)
    - [Coding resources](https://github.com/sparklabnyc/resources/wiki/Reading-and-learning#coding)
-   - [Reproducible research](reproducible-research)
 - Courses and training
    - [Reading and learning](Reading-and-learning)
    - [Research Standards](Research-Standards)
