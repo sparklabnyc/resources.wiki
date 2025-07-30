@@ -20,8 +20,8 @@ This page provides guidelines for contributing to and editing the lab wiki. Plea
   - Use the built-in Markdown editor to make changes.  
   - Preview your edits and save when ready.
   - More information on editing and adding pages to GitHub wikis is [available from GitHub](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
-- Editing Via Forking (Better if you want review or unsure of changes)
-> Setup GitHub on your machine first if you haven't already.
+- Editing Via Forking (Better if you want to review or are unsure of changes)
+> Set up GitHub on your machine first if you haven't already.
 ### 1. Fork the Wiki Repository
 - Go to the main repository on GitHub.
 - Click **Fork** (top right).
@@ -45,17 +45,17 @@ Once approved, your changes will be merged into the main wiki!
 ## Learning Markdown
 [Simple Markdown tutorial](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
  
-Markdown is suppose to be a easy, readable, and lightweight Language so the best way to learn is to try !
+Markdown is supposed to be a easy, readable, and lightweight Language so the best way to learn is to try !
 - Use `#` for section headers.`#` through `######` get progressively smaller.
 - Use `-` for bullet points. You can add spaces before them to indent.
 - Use `[text](link)` to link somewhere, like another website.
-- Use `[text](Page Name)` to link to other pagesand `[[page-name#section-name]]` to link to a specific section.
+- Use `[text](Page Name)` to link to other pages and `[[page-name#section-name]]` to link to a specific section.
 - Use backticks `` `text` `` to get monospaced text with a gray background
 - You can also make code/text blocks by using three backticks (```) 
 - Here’s a more comprehensive resource for understanding Markdown syntax: [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) 
 
 ## Important Notes
 - Avoid deleting significant content without prior notice.
-- Always Proofread your edits  
-- Always backup important pages before making large edits.  
+- Always proofread your edits  
+- Always back up important pages before making large edits.  
 - Keep the wiki updated and accurate for all lab members.
