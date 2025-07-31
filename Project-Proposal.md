@@ -1,3 +1,6 @@
+TODO Merging with Porject Design 8/1
+
+
 Thinking about Starting a new reserach idea, method, or small side project?
 
 We **Strongly** encourage you to draft a clear **Project Proposal** before you begin
