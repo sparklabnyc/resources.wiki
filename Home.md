@@ -8,7 +8,7 @@ This is the lab wiki. For more info about our team, research, blog and publicati
 
 The SPARK LAB NYC, part of the Columbia University's Mailman School of Public Health, is committed to conducting research that addresses real-world challenges. We are dedicated to studying how climate change, environmental trends, and other public health challenges impact the well-being of communities. 
 
-We aim to produce transparent and impactful research that inform policies, empower communities, and advances environmental justice.
+We aim to produce transparent and impactful research that informs policies, empowers communities, and advances environmental justice.
 
 ## Have a question?
 
