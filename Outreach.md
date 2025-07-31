@@ -1,18 +1,18 @@
-## Open Source 
+## Open source 
 We are committed to collaboration. Many of our research studies, code, and datasets are made publicly available to promote transparency and reproducibility.
 
-Code and Data will be available on the [Sparklabnyc Github page](https://github.com/sparklabnyc).
+Code and data will be available on the [Sparklabnyc Github page](https://github.com/sparklabnyc).
 
-### Replication and Citations
+### Replication and citations
 
 When using our code, data, or methods in your research, please cite the relevant publications and/or repositories.
 
-### Questions or Issues?
-If you have questions about using or citing our work, or encounter any problems please reach out to the corresponding authors instead.
+### Questions or issues?
+If you have questions about using or citing our work, or encounter any problems, please reach out to the corresponding authors instead.
 
-## Getting Involved
+## Getting involved
 
-### Research Collaborations
+### Research collaborations
 
 We welcome collaborations with other researchers, institutions, and community organizations. If you are interested in working together on a project, sharing data and methods, or developing research questions, we would love to hear from you.
 
@@ -22,37 +22,37 @@ We welcome collaborations with other researchers, institutions, and community or
 - Reach out with a proposal or idea
 - We are happy to discuss opportunities 
 
-### Student and Volunteer Opportunities
+### Student and volunteer opportunities
 
 We offer opportunities for students, interns, and volunteers to contribute to our research
 
 **To get started:** 
-- Check our [Lab Members Page](https://sparklabnyc.github.io/site/the_team.html) for current openings
+- Check our [lab members Page](https://sparklabnyc.github.io/site/the_team.html) for current openings
 - Read our [onboarding page](https://github.com/sparklabnyc/resources/wiki/Onboarding) for more details and the process
- - Send a email with your CV and statement of intrest for inquiries
+ - Send an email with your CV and statement of interest for inquiries
 
-### Community Engagement
+### Community engagement
 
-We aim to make our research accessible and impactful for the communities we serve. This includes working closely with community leaders, advocacy groups, and local local legislative to ensure our work addresses real-world challenges.
+We aim to make our research accessible and impactful for the communities we serve. This includes working closely with community leaders, advocacy groups, and local legislators to ensure our work addresses real-world challenges.
 
-**Get Involved:**
+**Get involved:**
 
-- Suggest topics and question for our research
+- Suggest topics and questions for our research
 - Invite us to speak at your organization or event
 - Partner with us on outreach and educational initiatives
 
 ## Contact
 
-### General Contact
+### General contact
 
 For general inquiries about the lab, research collaborations, or opportunities:
 
 - Lab Website:  [SPARK Lab NYC](https://sparklabnyc.github.io/site/home.html)
 - PI Email: [robbie.parks@columbia.edu](mailto:robbie.parks@columbia.edu)
 
-### Lab Members
+### Lab members
 
-If you need to reach a specific member, please refer to our [Lab Members Page](https://sparklabnyc.github.io/site/the_team.html) for individual contact details.
+If you need to reach a specific member, please refer to our [lab members Page](https://sparklabnyc.github.io/site/the_team.html) for individual contact details.
 
 &nbsp;
 
