@@ -1,37 +1,37 @@
 
 
-This page provides guidelines for contributing to and editing the lab wiki. Please update and contribute to the Wiki!
+This page provides guidelines for contributing to and editing the lab wiki. Please update and contribute to the wiki!
 
-### Getting Permission and Access
+### Getting permission and access
 
-- Ask the PI or Lab manager for approval to edit
+- Ask the PI or lab manager for approval to edit
 - Confirm that you have GitHub editing access or ask for it
 
-### Accessing the Wiki
+### Accessing the wiki
 
 - You can edit the wiki either by: 
-  - **Direct editing on GitHub Wiki interface**  
+  - **Direct editing on GitHub wiki interface**  
   - **Forking the wiki repository and submitting a PR**
 
-### Editing the Wiki
-- Editing Directly (Better for Smaller Updates)
-  - Navigate to the **Wiki** tab in the resource repository.  
-  - Open the page you want to edit and click the **Edit** button in the upper right of the page.  
+### Editing the wiki
+- Editing directly (Better for Smaller Updates)
+  - Navigate to the **wiki** tab in the resource repository.  
+  - Open the page you want to edit and click the **edit** button in the upper right of the page.  
   - Use the built-in Markdown editor to make changes.  
   - Preview your edits and save when ready.
   - More information on editing and adding pages to GitHub wikis is [available from GitHub](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
-- Editing Via Forking (Better if you want to review or are unsure of changes)
+- Editing via forking (better if you want to review or are unsure of changes)
 > Set up GitHub on your machine first if you haven't already.
-### 1. Fork the Wiki Repository
+### 1. Fork the wiki repository
 - Go to the main repository on GitHub.
-- Click **Fork** (top right).
+- Click **fork** (top right).
 - This creates your own copy under your GitHub account.
-### 2. Make Edits in Your Fork
-- Navigate to the **Wiki** tab in your forked repository.
+### 2. Make edits in your fork
+- Navigate to the **wiki** tab in your forked repository.
 - Open the page you want to edit.
-- Click the **Edit** (pencil) button at the top right.
+- Click the **edit** (pencil) button at the top right.
 - Make your changes using the built-in Markdown editor.
-- Preview your edits and click **Save Page**.
+- Preview your edits and click **save page**.
 
 ### 3. Create a Pull Request (PR)
 
@@ -45,16 +45,16 @@ Once approved, your changes will be merged into the main wiki!
 ## Learning Markdown
 [Simple Markdown tutorial](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
  
-Markdown is supposed to be a easy, readable, and lightweight Language so the best way to learn is to try !
+Markdown is supposed to be an easy, readable, and lightweight language, so the best way to learn is to try!
 - Use `#` for section headers.`#` through `######` get progressively smaller.
 - Use `-` for bullet points. You can add spaces before them to indent.
 - Use `[text](link)` to link somewhere, like another website.
-- Use `[text](Page Name)` to link to other pages and `[[page-name#section-name]]` to link to a specific section.
+- Use `[text](page name)` to link to other pages and `[[page-name#section-name]]` to link to a specific section.
 - Use backticks `` `text` `` to get monospaced text with a gray background
 - You can also make code/text blocks by using three backticks (```) 
 - Here’s a more comprehensive resource for understanding Markdown syntax: [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) 
 
-## Important Notes
+## Important notes
 - Avoid deleting significant content without prior notice.
 - Always proofread your edits  
 - Always back up important pages before making large edits.  
