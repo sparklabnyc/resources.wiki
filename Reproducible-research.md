@@ -1,7 +1,7 @@
-## Intro to Reproducible Research
+## Intro to reproducible research
 
 ### Overview
-Scientific findings and evidence are strengthened if they can be replicated and confirmed by other researchers. Transparency in research, through documentation and Open Access, allows others to reproduce and add to your results. New researchers can reuse data or code from prior projects to verify old findings or develop new analyses.
+Scientific findings and evidence are strengthened if they can be replicated and confirmed by other researchers. Transparency in research, through documentation and open access, allows others to reproduce and add to your results. New researchers can reuse data or code from prior projects to verify old findings or develop new analyses.
 
 ### Definitions
 
@@ -9,54 +9,54 @@ Scientific findings and evidence are strengthened if they can be replicated and 
 
 **Replicable**: A study is replicable when independent researchers collect new data and follow the same experimental or analytical procedures as the original study and still arrive at the same findings.
 
-### Why does Reproducibility Matter 
+### Why does reproducibility matter 
 
 Reproducibility isn't just about being able to rerun code. It's about being able to build on the foundation that the study establishes. Reproducibility promotes scientific integrity, collaboration, and equity. 
 
-### Benefits and Risks
+### Benefits and risks
 
 There are many benefits to having your study be reproducible:
-  - Verification: Others can independently check results and methods
-  - Reuse: Code and Data can be used to support new studies
-  - Peer Access: Leads to faster peer reviews and more citations
-  - Educational Utility: Trains students and emerging researchers
+  - Verification: others can independently check results and methods
+  - Reuse: code and data can be used to support new studies
+  - Peer Access: leads to faster peer reviews and more citations
+  - Educational utility: trains students and emerging researchers
 
 But it also comes with some drawbacks:
-  - Time and Effort: Writing reproducibly will take more time and planning. Documentation will take longer and needs more guidance
-  - Data Sensitivity: Not all data can be shared due to restrictions and guidelines.
-  - Fear of Error Exposure: Some researchers may hesitate to share code that might reveal errors or mistakes
+  - Time and effort: writing reproducibly will take more time and planning. Documentation will take longer and needs more guidance
+  - Data sensitivity: not all data can be shared due to restrictions and guidelines.
+  - Fear of error exposure: Some researchers may hesitate to share code that might reveal errors or mistakes
 
-## Open Research
+## Open research
 Open research aims to transform research by making it more reproducible, transparent, and collaborative. Open research is the practice of making research data and code publicly accessible.
 
 To achieve this, each element of the research process should:
 
-* _Be publicly available_: It is difficult to use and benefit from knowledge hidden behind barriers, so make the code and data accessible.
-* _Be reusable_: Research methods need to be licensed appropriately, so that prospective users know any limitations on reuse.
-* _Be transparent_: Provide clear statements of how the research findings were produced and what they contain.
+* _Be publicly available_: it is difficult to use and benefit from knowledge hidden behind barriers, so make the code and data accessible.
+* _Be reusable_: research methods need to be licensed appropriately, so that prospective users know any limitations on reuse.
+* _Be transparent_: provide clear statements of how the research findings were produced and what they contain.
 
-Open Research aims to encourage collaboration and continuation. It is also a nice habit to document your work.
+Open research aims to encourage collaboration and continuation. It is also a nice habit to document your work.
 
-* _Open Data_: Documenting and sharing research data openly.
-* _Open Source Software_: Documenting research code and methods.
-* _Open Hardware_: Documenting designs, materials, and other relevant information related to hardware.
-* _Open Access_: Making all published outputs accessible for use and impact.
-* _Open Notebooks_: An emerging practice where emerging researchers make their entire research process publicly available.
+* _Open data_: documenting and sharing research data openly.
+* _Open source Software_: documenting research code and methods.
+* _Open hardware_: documenting designs, materials, and other relevant information related to hardware.
+* _Open access_: making all published outputs accessible for use and impact.
+* _Open notebooks_: an emerging practice where emerging researchers make their entire research process publicly available.
 
-## Version Control
+## Version control
 The work of many contributors in the group needs to be managed into a single set of shared working documents. The management of changes or additions made in a file or project is called versioning. Reproducibility requires providing the code and data used to create a figure. In practice, the data and code are changed regularly, but you must record when these changes are made and why. Version control is a method to record changes made in a file so you and your collaborators can track its history and review any modifications. GitHub is a powerful tool for version control and is recommended because it allows contributors to see the versions and changes, as well as make additions.
 
 Version control is essential for collaborative projects where many people work on the same data or code at the same time and build on each other’s work. With a version control system, the changes made by different people can be tracked and often merged automatically, saving a significant amount of manual effort. Your findings will be easier to reproduce and build upon. Additionally, version control hosting services like GitHub, GitLab, and others offer structured ways to communicate and collaborate, such as through pull requests, code reviews, and issues.
 
-## Code Reproducibility 
+## Code reproducibility 
 
 ### Introduction
 
-**[Code Reproducibility Exemplars](https://github.com/sparklabnyc)**
+**[Code reproducibility exemplars](https://github.com/sparklabnyc)**
 
-This guide provides an in-depth look at how to use code reproducibility in research projects using GitHub. We will provide a real-world exemplar drawn from the [USA Floods Mortality GitHub repository](https://github.com/sparklabnyc/usa_floods_mortality_2024). This repository exemplifies best practices in reproducible research from environment setup and code organization to documentation.
+This guide provides an in-depth look at how to use code reproducibility in research projects using GitHub. We will provide a real-world exemplar drawn from the [USA floods mortality GitHub repository](https://github.com/sparklabnyc/usa_floods_mortality_2024). This repository exemplifies best practices in reproducible research from environment setup and code organization to documentation.
 
-### Reproducible Environments
+### Reproducible environments
 Ensuring that others can run your code in your same environment is key to reproducibility.
 
 A reproducible environment ensures that your code runs the same way on different machines by keeping the versions of packages and system dependencies consistent. This prevents errors from version changes. 
@@ -84,16 +84,16 @@ This is a decent example of a reproducible environment, which automatically chec
 There was no guide on how to run the project, so I will provide a simple environment setup guide for newer researchers unfamiliar with RStudio
 
 1. Open RStudio
-2. Go to File, New Project, Version Control, Git, and then paste the URL to clone the project
-3. Save the Repo to your local files and run packages_to_load to set up the environment and dependencies
+2. Go to file, new project, version control, git, and then paste the URL to clone the project
+3. Save the repo to your local files and run packages_to_load to set up the environment and dependencies
 4. Run the program and rerun the analysis procedure to get the outputs
 
 ### Code
 
-For Code Reproducibility, the code should be clearly presented and combined with comments that could help users understand the role of that chunk in the program to get the output
+For code reproducibility, the code should be clearly presented and combined with comments that could help users understand the role of that chunk in the program to get the output
 
 Take an example from [usa_floods_mortality_2024/02_code/2a_data_prep
-/a_00_process_nchs_mortality.R](https://github.com/sparklabnyc/usa_floods_mortality_2024/blob/main/02_code/2a_data_prep/a_00_process_nchs_mortality.R) the code below has each chunk clearly labeled so that users can understand what exactly the code does.  
+/a_00_process_nchs_mortality.R](https://github.com/sparklabnyc/usa_floods_mortality_2024/blob/main/02_code/2a_data_prep/a_00_process_nchs_mortality.R). The code below has each chunk clearly labeled so that users can understand what exactly the code does.  
 
 ```md 
 rm(list = ls())
@@ -170,7 +170,7 @@ model_results <- run_model_function_all(groups,expo_types,expo_thresholds,flood_
   rownames_to_column()
 #model_results %>% write_csv(paste0(model.output.folder, "model_results_all_mort_causes.csv"))
 ```
-This output code shows a really good example of what well-documented code should be to ensure Reproducibility. Every part of the code should have comments telling the user what that part does for the larger project.
+This output code shows a really good example of what well-documented code should be to ensure reproducibility. Every part of the code should have comments telling the user what that part does for the larger project.
 
 ```md
 
@@ -393,15 +393,15 @@ Here is an example of a well-organized project directory. It includes a clearly 
 ## Licensing 
 Licensing is a critical component of reproducible and open research. It determines how others may use, adapt, and share your work. A good licensing choice protects your rights while enabling collaborative reuse. Without a license, others cannot legally use your work.
 
-### What is Licensing
+### What is licensing
 
 Licensing governs the legal use of intellectual property, including:
 
-- **Copyright**: Granted to authors of original works (code, papers, images, datasets).
-- **Patents**: Protect inventions or processes, often not applicable to most open research outputs.
-- **Trademarks**: Protect logos and names used for branding a tool, software, or service.
+- **Copyright**: granted to authors of original works (code, papers, images, datasets).
+- **Patents**: protect inventions or processes, often not applicable to most open research outputs.
+- **Trademarks**: protect logos and names used for branding a tool, software, or service.
 
-### Types of Licenses
+### Types of licenses
 
 | Type           | Description                                                                 |
 |----------------|-----------------------------------------------------------------------------|
@@ -410,9 +410,9 @@ Licensing governs the legal use of intellectual property, including:
 | **Copyleft**      | Allows users to freely use, modify, and distribute the software, as well as any derivative works, but with the condition that these freedoms are preserved in any redistributed versions |
 | **Restrictive**   | Limits reuse for specific purposes only (e.g., non-commercial, research only). |
 
-For Stored Data and Code, you can place a LICENSE file in your GitHub repo.
+For stored data and dode, you can place a LICENSE file in your GitHub repo.
 
-## Citations and Attribution
+## Citations and attribution
 Citations and attribution are crucial in academic and research settings for acknowledging the intellectual contributions of others. 
 
 In reproducible research, citations and attribution are very critical. Providing proper attribution allows all contributors to receive appropriate credit and allows for greater transparency. It allows others to build on your work and verify the findings. 
