@@ -26,19 +26,19 @@
     - [Processing shape data](Processing-shape-data)
     - [Fixing defunct US county codes](Fixing-defunct-US-county-codes)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
-- Lab infrastructure and resources
+- [Lab infrastructure and resources](Lab-infrastructure-and-resources)
    - [Ethics and IRB](Ethics-and-IRB)
    - [Editing the wiki](Editing-the-Wiki)
-   - Document templates
+   - [Document templates](Document-templates)
       - [Document naming](Document-naming)
       - [Goals planning](Goals-planning)
       - [Project management](Project-Management-Docs)
       - [Manuscripts](Manuscripts)
-   - Computing
+   - [Computing](Computing)
       - [OS setup](OS-setup)
       - [HPC](HPC)
       - [R project template](R-project-setup)
-   - Courses and training
+   - [Courses and training](Courses-and-training)
       - [Reading and learning](Reading-and-learning)
       - [Research practices](Research-practices)
       - [Resources](Resources)
