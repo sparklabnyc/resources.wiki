@@ -29,7 +29,7 @@ We welcome collaborations with other researchers, institutions, and community or
 We offer opportunities for students, interns, and volunteers to contribute to our research.
 
 **To get started:** 
-- Check our [lab members Page](https://sparklabnyc.github.io/site/the_team.html) for current openings
+- Check our [lab members page](https://sparklabnyc.github.io/site/the_team.html) for current openings
 - Read our [onboarding page](https://github.com/sparklabnyc/resources/wiki/Onboarding) for more details and the process
 - Send an email with your CV and a statement of interest if you'd like to inquire
 
