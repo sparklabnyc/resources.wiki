@@ -2,7 +2,7 @@
 TBC
 
 ## Project proposal(goals planning)
-TODO Merging with Porject Design 8/1
+TODO
 
 Thinking about Starting a new reserach idea, method, or small side project?
 
