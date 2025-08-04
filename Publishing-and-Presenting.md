@@ -1,19 +1,15 @@
-## Communicating for Impact
+## Communicating for impact
 
 TBC
 
-### Promoting and Sharing Your Work
-
+## Promoting and sharing your work
 TBC
 
-## Writing and Publishing Your Work
+## Writing and publishing your work
 TBC
 
-## Presenting Your Work
-TBC
+## Creating presentations and posters
+Remember to use the [lab's logo](https://github.com/sparklabnyc/resources/wiki/Lab-logo) in your presentations
 
-### Creating Presentations and Posters
-TBC
-
-### Writing a Paper
+## Presenting your work
 TBC
