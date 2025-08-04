@@ -1,5 +1,4 @@
-## Ethical scientific research 
-We strive to uphold high standards of integrity in every step of our research. Make sure to document every step of the journey. Write *good* code and note processes thoroughly so others could replicate or build on it. Promote transparency and chose open source. Protect the privacy and confidentiality of data involving human subjects.
+Ethically, we strive to uphold high standards of integrity in every step of our research. We document every step of the journey. We write good code and note processes thoroughly so others can replicate or build on it. We promote transparency and choose open source. We protect the privacy and confidentiality of data involving human subjects.
 
 ## IRB and Rascal
 The Institutional Review Board (IRB) is a committee that reviews and monitors research involving human participants. Its role is to protect the rights, safety, and privacy of those who participate in research. IRB makes sure that your experiment adheres to ethical standards. **Apply via Rascal if your project needs IRB review.**   
@@ -17,7 +16,7 @@ The Institutional Review Board (IRB) is a committee that reviews and monitors re
 
 ## Code of conduct
 
-We expect all lab members, collaborators, and visitors to maintain a welcoming, inclusive, and professional environment
+We expect all lab members, collaborators, and visitors to maintain a welcoming, inclusive, and professional environment.
 
 **Our Lab Code of Conduct includes:**
 
@@ -29,7 +28,7 @@ We expect all lab members, collaborators, and visitors to maintain a welcoming, 
 
 ## Online safety
 
-Protecting data, privacy, and digital information is essential for online safety
+Protecting data, privacy, and digital information is essential for online safety.
 
 **Best practices**:
 - Use secured, encrypted passwords
