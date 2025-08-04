@@ -1,0 +1,1 @@
+This section of the lab wiki covers the tools, practices, and systems that support our research in the lab. It includes topics such as computing setup, organization, and ethics. Please use this part of the lab wiki to familiarize yourself with our lab's resources and procedures.
