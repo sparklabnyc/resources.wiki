@@ -1,0 +1,1 @@
+This section provides guidance on research in the lab. It covers the fundamentals of designing, implementing, and conducting a research study. The lab wiki sections include examples of usage of Bayesian modelling for environmental health and data sources that you can build on. Use the reproducible research section to build on your skills and start on your project.
