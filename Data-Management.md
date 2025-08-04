@@ -1,14 +1,14 @@
-## Creating Data
+## Creating data
 TBC
 
-## Organising Data
+## Organising data
 TBC
 
-## Cleaning Data
+## Cleaning data
 TBC
 
-## Archiving and Sharing Data
+## Archiving and sharing data
 TBC
 
-## Data Ethics
+## Data ethics
 TBC
