@@ -22,6 +22,7 @@ Remember to remain flexible in your planning process and be prepared to adapt yo
 ## Example of successful goals planning
 
 Spring 2024 Rotation Goals and Objectives
+
 Allison Stewart 
 
 ### Research Rotation Goals 
