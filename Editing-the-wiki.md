@@ -14,14 +14,14 @@ This page provides guidelines for contributing to and editing the lab wiki. Plea
   - **Forking the wiki repository and submitting a PR**
 
 ### Editing the wiki
-- Editing directly (Better for Smaller Updates)
+- Editing directly (better for smaller updates)
   - Navigate to the **wiki** tab in the resource repository.  
   - Open the page you want to edit and click the **edit** button in the upper right of the page.  
   - Use the built-in Markdown editor to make changes.  
   - Preview your edits and save when ready.
   - More information on editing and adding pages to GitHub wikis is [available from GitHub](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
 - Editing via forking (better if you want to review or are unsure of changes)
-> Set up GitHub on your machine first if you haven't already.
+> Set up GitHub on your machine first if you haven't already done so.
 ### 1. Fork the wiki repository
 - Go to the main repository on GitHub.
 - Click **fork** (top right).
