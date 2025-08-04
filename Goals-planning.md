@@ -1,7 +1,7 @@
 
 ## Summary
 
-Here is a brief guideline for determining research goals and objectives. Please adapt this to your specific projects; this is a starting point to get you thinking. A previous acceptable example is found at the bottom of this section. Please use as a template if you wish in a word processing application.
+Here is a brief guideline for determining research goals and objectives. Please adapt this to your specific projects; this is a starting point to get you thinking. A previous acceptable example is found at the bottom of this section. Please use it as a template if you wish in a word processing application.
 
 ## Steps to create goals
 
@@ -19,7 +19,7 @@ Here is a brief guideline for determining research goals and objectives. Please 
 
 Remember to remain flexible in your planning process and be prepared to adapt your goals and objectives if any unexpected challenges or opportunities arise. Regularly review and reassess your goals to ensure they remain achievable.
 
-## Example of successful goals planning ([guide based on this exampler](https://github.com/sparklabnyc/resources/wiki/Project-Design#project-proposalgoals-planning))
+## Example of successful goals planning ([explanation](https://github.com/sparklabnyc/resources/wiki/Project-Design#project-proposalgoals-planning))
 
 Spring 2024 Rotation Goals and Objectives
 
