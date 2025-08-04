@@ -4,6 +4,7 @@
    - [Projects](Projects)
    - [Publications](https://sparklabnyc.github.io/site/publications.html)
    - [Lab activities](https://sparklabnyc.github.io/site/lab_activities.html)
+   - [Lab logo](Lab-logo)
 - [Onboarding](Onboarding)
    - [Expectations](Expectations)
    - [Lab meetings](Lab-meetings)
