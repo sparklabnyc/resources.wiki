@@ -1,11 +1,11 @@
-## Preparing Data for Analysis
+## Preparing data for analysis
 TBC
 
-## Common Analysis Models and Methods
+## Common analysis models and methods
 TBC
 
 ## Tools
 TBC
 
-## Figures and Graphs
+## Figures and graphs
 Tbc
