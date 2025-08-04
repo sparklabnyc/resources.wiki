@@ -19,7 +19,7 @@ Here is a brief guideline for determining research goals and objectives. Please 
 
 Remember to remain flexible in your planning process and be prepared to adapt your goals and objectives if any unexpected challenges or opportunities arise. Regularly review and reassess your goals to ensure they remain achievable.
 
-## Example of successful goals planning ([check out the guide based on this exampler](https://github.com/sparklabnyc/resources/wiki/Project-Design#project-proposalgoals-planning))
+## Example of successful goals planning ([guide based on this exampler](https://github.com/sparklabnyc/resources/wiki/Project-Design#project-proposalgoals-planning))
 
 Spring 2024 Rotation Goals and Objectives
 
