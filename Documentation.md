@@ -1,17 +1,17 @@
-## Research Documentation
+## Research documentation
 TBC
 
-## Documentation for Reproducible Research
+## Documentation for reproducible research
 TBC
 
-## Types of Documentation in a Research Project
+## Types of documentation in a research project
 TBC
 
-## How and What to Document
+## How and what to document
 TBC
 
-## Creating Documentation
+## Creating documentation
 TBC
 
-## Standards and Examples
+## Examplars
 TBC
