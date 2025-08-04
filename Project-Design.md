@@ -1,4 +1,4 @@
-## Project Design Overview
+## Project design overview
 TBC
 
 ## Project proposal(goals planning)
@@ -26,13 +26,13 @@ Rough estimated Timeline
 Support or Funding (Optional if you need funding or help with the project)
 You should reach out to the PI or your mentor to confirm the project and the feasibility
 
-## Designing the Project
+## Designing the project
 TBC
 
-## Key Elements
+## Key elements
 TBC
 
-## Project Repo
+## Project repo
 TBC
 
 ## Templates
