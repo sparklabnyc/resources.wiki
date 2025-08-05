@@ -1,4 +1,4 @@
-Using Columbia's HPC
+## Using Columbia's HPC
 
 [Ginsburg HPC Cluster User Guide](https://confluence.columbia.edu/confluence/display/rcs/Ginsburg+HPC+Cluster+User+Documentation)
 
