@@ -84,7 +84,7 @@ Data Analysis
 6.	Two-sided t-tests to evaluate whether the sociodemographic characteristics of high perceived risk-high vulnerability county clusters differ statistically from other clusters
 7.	Spatial visualization: create maps to visually represent identified clusters and associations
 
-
+## Example of project proposal below
 
 _The goals planning example clearly states the research question and provides the procedure that the student will use in the research project._
 
