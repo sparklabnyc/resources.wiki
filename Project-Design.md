@@ -29,7 +29,11 @@ Decide which analytical methods or models to employ. Justify the usage of that m
 
 Draft a plan for your mentor to consider the feasibility and scope of the project.
 
-## Project proposal ([goals planning](https://github.com/sparklabnyc/resources/wiki/Goals-planning))
+## Project proposal
+
+**Goals planning**
+
+Here is a brief guideline for determining research goals and objectives. Please adapt this to your specific projects; this is a starting point to get you thinking. A previous acceptable example is found at the bottom of this section. Please use it as a template if you wish in a word processing application.
 
 Thinking about starting a new research project?
 
