@@ -1,5 +1,5 @@
 - [Home](Home)
-- [About the lab:](About-the-lab)
+- [About the lab](About-the-lab)
    - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
    - [Completed projects](Completed-projects)
    - [Publications](https://sparklabnyc.github.io/site/publications.html)
