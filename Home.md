@@ -4,6 +4,10 @@
 
 This is the lab wiki. For more info about our team, research, blog and publications see [sparklabnyc.github.io](https://sparklabnyc.github.io/).
 
+Please use the sidebar (on the right) to navigate to particular sections.
+
+Special thanks to Jackson Chen for setting up the Wiki.
+
 ## Mission
 
 The SPARK LAB NYC, part of the Columbia University's Mailman School of Public Health, is committed to conducting research that addresses real-world challenges. We are dedicated to studying how climate change, environmental trends, and other public health challenges impact the well-being of communities. 
