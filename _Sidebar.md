@@ -18,7 +18,7 @@
       - [Project design](Project-Design)
       - [Data management](Data-Management)
       - [Data analysis and visualization](Data-Analysis-and-Visualization)
-      - [Documentation](Documentation)
+      - [Documentation required for publishing work](Documentation-required-for-publishing-work)
       - [Publishing and presenting](Publishing-and-Presenting)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
     - [Bayesian models in numpyro](Bayesian-models-in-numpyro)
