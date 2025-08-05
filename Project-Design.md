@@ -171,8 +171,8 @@ Project repositories should include a README, a description, a code folder, a da
 ### Templates
 Check out the [templates](https://github.com/sparklabnyc/resources/wiki/Document-templates) that we have in the lab wiki first.
 
-Then feel free to search online or use some of the templates that I recommended here
+Then feel free to search online or use some of the templates that I recommended here for a research proposal
    - [A Conceptual Framework for Scheduling Constraint Management](https://www.uh.edu/~lsong5/documents/A%20sample%20proposal%20with%20comment.pdf)
-   - [Medical Students as Mediators of Change in Tobacco Use”](https://files-profile.medicine.yale.edu/documents/3423a2e9-5221-4a37-8682-18769071d9b2)
+   - [Medical Students as Mediators of Change in Tobacco Use](https://files-profile.medicine.yale.edu/documents/3423a2e9-5221-4a37-8682-18769071d9b2)
    - [York ST John University examples](https://www.yorksj.ac.uk/study/postgraduate/research-degrees/apply/examples-of-research-proposals/)
 
