@@ -34,7 +34,6 @@
    - [Ethics and IRB](Ethics-and-IRB)
    - [Editing the wiki](Editing-the-Wiki)
    - [Document templates](Document-templates)
-      - [Manuscripts](Manuscripts)
    - [Computing](Computing)
       - [OS setup](OS-setup)
       - [Columbia HPC](https://github.com/sparklabnyc/resources/wiki/Columbia-HPC)
