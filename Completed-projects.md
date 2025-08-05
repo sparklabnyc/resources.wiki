@@ -1,5 +1,3 @@
-## Completed projects  
-
 ### 2025
 
 **A Critical Gap in Addressing Mental Health in Heat-Health Action Plans Worldwide**  
