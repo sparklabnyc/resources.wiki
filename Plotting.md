@@ -1,0 +1,1 @@
+The following section details what and where some of the commonly used plotting resources are.
