@@ -4,7 +4,7 @@
 - Gabriela Imbert
 
 ## August 2025
-- ISEE practice talks
+- ISEE 2025 (Atlanta) practice talks
 
 ## June 2025
 - Jiaye Ge
