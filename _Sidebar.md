@@ -1,7 +1,7 @@
 - [Home](Home)
 - [About SPARK Lab NYC](About-the-lab)
-   - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
    - [Completed projects](Completed-projects)
+   - [Lab members](https://sparklabnyc.github.io/site/the_team.html)
    - [Publications](https://sparklabnyc.github.io/site/publications.html)
    - [Lab activities](https://sparklabnyc.github.io/site/lab_activities.html)
    - [Lab logo](Lab-logo)
