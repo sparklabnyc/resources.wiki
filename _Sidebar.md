@@ -30,6 +30,7 @@
     - [Data management](Data-Management)
     - [Data analysis and visualization](Data-Analysis-and-Visualization)
     - [Document naming](Document-naming)
+- [Publication and presentation guidance](Publication-and-presentation-guidance)
     - [Documentation required for publishing work](Documentation-required-for-publishing-work)
     - [Publishing and presenting your work](Publishing-and-presenting-your-work)
 - [Lab infrastructure and resources](Lab-infrastructure-and-resources)
