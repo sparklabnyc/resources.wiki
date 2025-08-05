@@ -19,7 +19,7 @@ To add previous meetings
 
 ## Funding
 
-[Questions to consider](https://john.cs.olemiss.edu/~hcc/researchMethods/notes/HeilmeierQuestions.html) when writing a research proposal.
+[Questions to consider](https://john.cs.olemiss.edu/~hcc/researchMethods/notes/HeilmeierQuestions.html) when writing a [research proposal](https://github.com/sparklabnyc/resources/wiki/Project-Design#designing-the-project).
 
 How I find funding:
 
