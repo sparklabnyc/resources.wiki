@@ -13,3 +13,6 @@ Remember to use the [lab's logo](https://github.com/sparklabnyc/resources/wiki/L
 
 ## Presenting your work
 TBC
+
+## Creating a repo for your project
+TBC
