@@ -55,11 +55,9 @@ Consider both short and long-term goals. For example, a short-term goal might be
 
 Determine which goals and objectives to prioritize over others given their importance and feasibility within the timeframe. Sequence your tasks accordingly.
 
-
+## Example of project proposal
 
 _The following is an example provided by the lab based on a successful goal planning. This model is based on Allison Stewart's Spring 2024 research rotation. Below you will find the full document and text blurbs to explain the document_
-
-
 
 Spring 2024 Rotation Goals and Objectives
 
