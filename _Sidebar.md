@@ -16,6 +16,7 @@
   - [Reproducible research](Reproducible-Research)
       - [Code reproducibility](Reproducible-Research#Code-Reproducibility)
       - [Project design](Project-Design)
+      - [Research proposal example](Research-proposal-example)
       - [Data management](Data-Management)
       - [Data analysis and visualization](Data-Analysis-and-Visualization)
       - [Documentation required for publishing work](Documentation-required-for-publishing-work)
