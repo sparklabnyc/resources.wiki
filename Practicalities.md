@@ -8,7 +8,7 @@
 
 Regular group meeting held once a month usually on a Wednesday (if you don't have the next one booked in your calendar you should so ask Robbie).
 
-To add previous meetings
+[List of previous meetings](https://github.com/sparklabnyc/resources/wiki/Lab-meetings)
 
 ### Templates and documents
 
