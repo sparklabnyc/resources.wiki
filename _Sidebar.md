@@ -19,7 +19,7 @@
       - [Data management](Data-Management)
       - [Data analysis and visualization](Data-Analysis-and-Visualization)
       - [Documentation required for publishing work](Documentation-required-for-publishing-work)
-      - [Publishing and presenting](Publishing-and-Presenting)
+      - [Publishing and presenting your work](Publishing-and-presenting-your-work)
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
     - [Bayesian models in numpyro](Bayesian-models-in-numpyro)
     - [Postprocessing model estimates](Postprocessing-model-estimates)
