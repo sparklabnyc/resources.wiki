@@ -20,6 +20,7 @@
   - [Bayesian modelling for environmental health](Bayesian-modelling-for-environmental-health)
     - [numpyro: Bayesian models](Bayesian-models-in-numpyro)
     - [numpyro: Postprocessing model estimates](Postprocessing-model-estimates)
+- [Plotting](Plotting)
     - [Processing shape data](Processing-shape-data)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
 - [Research guidance](Research-guidance)
