@@ -1,8 +1,8 @@
 ## MSPH Columbia stuff
 
-- To book a room in ARB, please email Brandy Coleman (bc2892@cumc.columbia.edu) with the date and time of the booking.
+- To book a room in ARB, please email Brandy Coleman (bc2892@cumc.columbia.edu) with the date and time of the booking. If it's something for the lab, also cc Robbie.
 
-## SPARK Lab stuff
+## SPARK Lab NYC stuff
 
 ### Meetings
 
