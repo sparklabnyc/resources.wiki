@@ -33,7 +33,6 @@
    - [Ethics and IRB](Ethics-and-IRB)
    - [Editing the wiki](Editing-the-Wiki)
    - [Document templates](Document-templates)
-      - [Goals planning](Goals-planning)
       - [Project management](Project-Management-Docs)
       - [Manuscripts](Manuscripts)
    - [Computing](Computing)
