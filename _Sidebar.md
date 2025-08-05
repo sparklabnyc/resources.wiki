@@ -23,7 +23,7 @@
     - [Fixing defunct US county codes](Fixing-defunct-US-county-codes)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
 - [Research guidance](Research-guidance)
-    - [Code reproducibility](Reproducible-Research#Code-Reproducibility)
+    - [Code reproducibility](Reproducible-Research)
     - [Project design](Project-Design)
     - [Project management](Project-Management-Docs)
     - [Research proposal example](Research-proposal-example)
