@@ -12,6 +12,8 @@
    - [Offboarding](Offboarding)
 - [Data](Data)
   - [Exposure data](exposure-data)
+  - [Population data](population-data)
+  - [Social data](social-data)
   - [US mortality and population data](US-mortality-and-population-data)
   - [Simulating mortality data](Simulating-mortality-data)
   - [US natality data](US-natality-data)
