@@ -25,7 +25,7 @@
 - [Plotting](Plotting)
     - [Processing shape data](Processing-shape-data)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
-- [Research guidance](Research-guidance)
+- [Research guidance](Research)
     - [Code reproducibility](Reproducible-Research)
     - [Project design](Project-Design)
     - [Project management](Project-Management-Docs)
