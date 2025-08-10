@@ -1,1 +1,1 @@
-TBC
+The following section contains guidance on how to publish and present.
