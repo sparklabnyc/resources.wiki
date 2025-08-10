@@ -1,1 +1,1 @@
-TBC
+The following section details the common resources used for computing.
