@@ -8,7 +8,7 @@
 - [Onboarding and offboarding](Onboarding-and-offboarding)
    - [Expectations](Expectations)
    - [Lab meetings](Lab-meetings)
-   - [Practicalities](Practicalities)
+   - [Practicalities](Operational-resources)
    - [Offboarding](Offboarding)
 - [Data](Data)
   - [Exposure data](exposure-data)
