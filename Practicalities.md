@@ -36,4 +36,4 @@ How I find funding:
 
 ## Other opportunities
 
-COP etc
+COP etc. Please feel free to add links.
