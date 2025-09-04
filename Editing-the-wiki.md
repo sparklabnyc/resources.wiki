@@ -4,7 +4,7 @@ This page provides guidelines for contributing to and editing the lab wiki. Plea
 
 ### Getting permission and access
 
-- Ask the PI or lab manager for approval to edit
+- If you are part of the lab, please feel free to edit, but please be responsible
 - Confirm that you have GitHub editing access or ask for it
 
 ### Accessing the wiki
