@@ -32,7 +32,6 @@ How I find funding:
 ## Conferences and summer schools to attend
 
 - [ISEE](https://www.iseepi.org/)
-- [International Conference on Urban Health](https://isuh.org/conference/)
 - [Probabilistic AI School](https://probabilistic.ai/)
 
 ## Other opportunities
