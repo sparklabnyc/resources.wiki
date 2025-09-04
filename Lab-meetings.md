@@ -1,7 +1,10 @@
 # 2025
 
-## September 2025
+## October 2025
 - Gabriela Imbert
+
+## September 2025
+- General discussion of projects
 
 ## August 2025
 - ISEE 2025 (Atlanta) practice talks
