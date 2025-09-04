@@ -45,7 +45,6 @@
    - [Columbia HPC](https://github.com/sparklabnyc/resources/wiki/Columbia-HPC)
    - [R project template](R-project-setup)
 - [Courses and training](Courses-and-training)
-   - [Reading and learning](Reading-and-learning)
    - [Research practices](Research-practices)
    - [Resources](Resources)
 - [Outreach](Outreach)
