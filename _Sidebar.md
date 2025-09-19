@@ -12,7 +12,7 @@
    - [Offboarding](Offboarding)
 - [Data](Data)
   - [Exposure data](exposure-data)
-  - [Population data](population-data)
+  - [Population data](US-population-data)
   - [Social data](social-data)
   - [US mortality and population data](US-mortality-and-population-data)
   - [ICD10 cause of death coding for US data](ICD10-cause-of-death-coding-for-US-data)
