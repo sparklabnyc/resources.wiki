@@ -1,6 +1,6 @@
 ## GitHub repos to process files
 
-https://github.com/sparklabnyc/nchs_natality_process_2024.git
+[Processing raw files from NCHS](https://github.com/sparklabnyc/nchs_raw_natality_process)
 
 ##  Location of raw natality files
 
