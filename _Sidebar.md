@@ -13,7 +13,7 @@
   - [Exposure data](exposure-data)
   - [Population data](population-data)
   - [Social data](social-data)
-  - [US mortality and population data](US-mortality-and-population-data)
+  - [US mortality data](US-mortality-data)
   - [ICD10 cause of death coding for US data](ICD10-cause-of-death-coding-for-US-data)
   - [Simulating mortality data](Simulating-mortality-data)
   - [US natality data](US-natality-data)
