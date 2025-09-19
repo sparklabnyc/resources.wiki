@@ -1,4 +1,4 @@
-## Expectations, mentorship, and lab Culture
+## Expectations, mentorship, and lab culture
 
 ### What we expect from you
 As a member of Spark Lab NYC, you are expected to:
