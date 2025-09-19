@@ -1,3 +1,3 @@
-## CDC
+## US
 
-[Monthly inferred population](https://github.com/sparklabnyc/cdc_population_monthly_infer)
+[CDC monthly inferred population](https://github.com/sparklabnyc/cdc_population_monthly_infer)
