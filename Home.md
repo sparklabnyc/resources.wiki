@@ -6,7 +6,7 @@ This is the lab wiki. For more info about our team, research, blog and publicati
 
 Please use the sidebar (on the right) to navigate to particular sections.
 
-Special thanks to Jackson Chen for setting up the Wiki.
+Special thanks to Jackson Chen and Theo Rashid for setting up the Wiki.
 
 ## Mission
 
