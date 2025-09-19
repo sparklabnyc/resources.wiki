@@ -4,7 +4,7 @@
 
 [ERA5](https://github.com/sparklabnyc/ERA5-grids-into-national-subnational-boundaries-Worldwide)
 
-[ERA5 (Darien Gap](https://github.com/sparklabnyc/overland_migration)
+[ERA5 (Darien Gap)](https://github.com/sparklabnyc/overland_migration)
 
 ## Tropical cyclones
 
