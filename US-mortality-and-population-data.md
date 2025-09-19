@@ -29,7 +29,7 @@ GitHub repo: https://github.com/sparklabnyc/us_national_mortality_processing_202
 
 ### Local (Robbie's office computer)
 
-~/data/mortality/US/state/processed/race/ (on Robbie office computer. Ask if you need access.) (Need to change to make more general e.g., ~/data/mortality/US/state/processed/YEAR/
+~/data/mortality/US/state/processed/race/ (on Robbie office computer. Ask if you need access.)
 
 ### In SPARK Lab NYC
 
