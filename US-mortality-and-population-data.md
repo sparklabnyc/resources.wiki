@@ -1,6 +1,7 @@
 ## GitHub repos to process files
 
-https://github.com/sparklabnyc/us_national_mortality_processing_2025/
+[Processing raw files from NCHS](https://github.com/sparklabnyc/nchs_raw_mortality_process)
+[Processing NBER files](https://github.com/sparklabnyc/us_national_mortality_processing_2025)
 
 ##  Location of raw mortality files
 
