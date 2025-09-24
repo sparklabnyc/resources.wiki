@@ -1,6 +1,7 @@
 # 2025
 
 ## October 2025
+- Alex Carlin
 - Gabriela Imbert
 
 ## September 2025
