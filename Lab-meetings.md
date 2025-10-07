@@ -1,5 +1,9 @@
 # 2025
 
+## November 2025
+- Maren Hale
+- Felipe Antequera
+
 ## October 2025
 - Alex Carlin
 - Gabriela Imbert
