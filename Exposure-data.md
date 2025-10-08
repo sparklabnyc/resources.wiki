@@ -12,6 +12,10 @@
 
 [G-TROPIC (worldwide)](https://github.com/sparklabnyc/global_tc_data)
 
+## Tornadoes
+
+[NOAA (USA)](https://github.com/sparklabnyc/usa_tornado_exposure_2025)
+
 ## Air pollution
 
 TBC
