@@ -1,5 +1,8 @@
 # 2025
 
+## December 2025
+- Data Science Capstone Students
+
 ## November 2025
 - Maren Hale
 - Felipe Antequera
