@@ -2,6 +2,7 @@
 
 ## December 2025
 - Data Science Capstone Students
+- TBD
 
 ## November 2025
 - Maren Hale
