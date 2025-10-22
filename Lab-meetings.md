@@ -1,8 +1,8 @@
 # 2025
 
 ## December 2025
-- Data Science Capstone Students
-- TBD
+- Bala Manikandan
+- Morgan Jackson
 
 ## November 2025
 - Maren Hale
