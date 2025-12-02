@@ -9,7 +9,6 @@
    - [Lab meetings](Lab-meetings)
    - [Operational resources](Operational-resources)
    - [Offboarding](Offboarding)
-   - [Presentation Protocol](Presentation Protocol)
 - [Data](Data)
   - [Exposure data](exposure-data)
   - [Population data](population-data)
