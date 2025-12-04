@@ -1,0 +1,15 @@
+## Presentation Protocol
+
+### Do you have an upcoming presentation or conference? You've come to the right place.
+
+Follow these steps to makes sure you receive adequate feedback from the lab in a timely manner: 
+
+### Step 1: Send your presentation draft to Robbie at least 2 weeks before your presentation date. 
+- Please do so to ensure enough time for feedback.
+
+### Step 2: Reach out to the Lab Manager at least 2 weeks before your presentation to set up a practice run-through with the lab.
+- Receive meaningful feedback from your peers to refine your presentation. 
+
+### If Issues Come Up
+
+If you ever feel that you’re not receiving sufficient support or need to raise a concern, please don’t hesitate to ask for help.
