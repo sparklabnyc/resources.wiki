@@ -1,6 +1,6 @@
 ## Presentation Protocol
 
-### Do you have an upcoming deadline for a presentation, conference or abstract? You've come to the right place.
+### Do you have an upcoming deadline for a presentation, conference, or manuscript? You've come to the right place.
 
 Follow these steps to makes sure you receive adequate feedback from the lab in a timely manner: 
 
@@ -8,7 +8,7 @@ Follow these steps to makes sure you receive adequate feedback from the lab in a
 - Please do so to ensure enough time for feedback.
 - The earlier the better!
 
-### Step 2: Reach out to the Lab Manager at least 2 weeks before your presentation to set up a practice run-through with the lab.
+### Step 2: (For Presentations) Reach out to the Lab Manager at least 2 weeks before your presentation to set up a practice run-through with the lab.
 - Receive meaningful feedback from your peers to refine your presentation. 
 - Can either be in person at a lab meeting or over Zoom. 
 
