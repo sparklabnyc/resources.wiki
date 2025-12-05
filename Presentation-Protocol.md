@@ -10,6 +10,7 @@ Follow these steps to makes sure you receive adequate feedback from the lab in a
 
 ### Step 2: Reach out to the Lab Manager at least 2 weeks before your presentation to set up a practice run-through with the lab.
 - Receive meaningful feedback from your peers to refine your presentation. 
+- Can either be in person at a lab meeting or over Zoom. 
 
 ### If Issues Come Up
 
