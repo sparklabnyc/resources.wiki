@@ -34,7 +34,27 @@ The main elements of a manuscript
 
 [I highly recommend this article for starting to draft your manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC9458406/)
 
-**Getting it published**
+## Guide for Notifying Co-Authors for Feedback
+
+Please see below for an example email for notifying co-authors to receive feedback. Generally, you should email your co-authors to request feedback at least 2 weeks prior to the submission deadline (unless it is a holiday period) to allow for adequate feedback time. 
+
+**Example Email**
+
+_Dear all,_
+	
+_You are receiving this email as you are credited as a co-author on the paper draft we have been working on:[Association between temperature and alcohol- and substance-related disorder hospitalizations in New York State]._
+	
+_Attached is a zip file with the main paper with figures and supplementary online content. We plan on submitting to [JAMA Psychiatry]; we think it’s worth a shot._
+	
+_If you are interested, the submission guidelines are here (Original Investigation). If you had other journals in mind where the paper could fit, suggestions would be very welcome (e.g., Lancet Psychiatry and others).It would be fantastic if you could please have a read through, comment and edit, then return the edited manuscripts by the end of [Friday March 11th 2022].I will remind you one week before._
+	
+_Of course you are all very busy, so if this will be a challenge, please let me know. It would also be great if you could track any changes you make using the track changes function on Word. That would make it a lot easier for me to make the necessary edits after reviewing your comments. May I suggest making your edits, then adding your initials to end of the file name once finished?_
+
+_Thank you in advance to each of you for your invaluable guidance and feedback._
+	
+_Best wishes,_
+
+## Getting it Published
 
 [Learn about authorship and rewrites](https://researcheracademy.elsevier.com/uploads/2024-09/4768%20Get%20published%20and%20noticed%20A5_WEB.pdf)
 
