@@ -3,6 +3,7 @@
 ## December 2025
 - Bala Manikandan
 - Morgan Jackson
+- Majd Abid
 
 ## November 2025
 - Maren Hale
