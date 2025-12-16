@@ -1,3 +1,8 @@
+# 2026
+
+## January 2026
+- Anna Palmer
+
 # 2025
 
 ## December 2025
