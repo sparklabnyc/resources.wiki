@@ -4,4 +4,4 @@
 
 ## Global
 
-[Gridded population](https://github.com/sparklabnyc/population_data)
+[Gridded population by ADM2](https://github.com/sparklabnyc/population_data)
