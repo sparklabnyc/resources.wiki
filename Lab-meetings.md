@@ -1,5 +1,8 @@
 # 2026
 
+## February 2026
+- Marcelo Jauregui-Volpe
+
 ## January 2026
 - Anna Palmer
 
