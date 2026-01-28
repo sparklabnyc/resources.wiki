@@ -8,4 +8,4 @@ TBC
 
 ## Social Vulnerability Index
 
-TBC
+[Global Gridded Relative Deprivation Index (GRDI)](https://github.com/sparklabnyc/grdi-data)
