@@ -2,9 +2,9 @@
 
 ## March 2026
 - Martha Lee
-- Majd Abid
 
 ## February 2026
+- Majd Abid
 - Marcelo Jauregui-Volpe
 
 ## January 2026
