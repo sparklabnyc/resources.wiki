@@ -26,7 +26,7 @@
 - [Plotting](Plotting)
     - [Processing shape data](Processing-shape-data)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
-    - [Interactive visualizations on R Shiny](Interactive-visualizations-on-R-Shiny)
+    - [Interactive visualizations on R Shiny](How-to-Host-Shiny-Apps-on-shinyapps.io)
 - [Research guidance](Research)
     - [Code reproducibility](Reproducible-Research)
     - [Project design](Project-Design)
