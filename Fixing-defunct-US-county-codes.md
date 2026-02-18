@@ -19,7 +19,7 @@ The spreadsheet contains:
 
 Most of the county boundary information is drawn from the supplemental materials of this paper: https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2626194
 
-While is possible to hardcode these FIPS changes into the code, it is actually much easier to directly read directly from the spreadsheet. The code below demonstrates how to do this:
+While is possible to hardcode these FIPS changes into the code, it is actually much easier to directly read directly from the spreadsheet. The example code below demonstrates how to do this:
 
 ```
 # Read in county group reference
@@ -46,7 +46,9 @@ dat.us <- dat.us %>%
   select(-new_fips_code)
 ```
 
-Because county geographies are merged to create stable analytical units, the same logic must be applied to spatial data used for mapping. Below is an example showing how to merge county geometries using the reference file and the `usmap` package:
+Because county geographies are merged to create stable analytical units, the same logic must be applied to US county shapefiles. There are two types of shapefiles you might use: a “nice” shapefile for maps and figures (available from the R package `usmap`), and a geographically accurate shapefile required for spatial joins and environmental data linkage (available from the R package `tigris`).
+
+Below is an example showing how to merge county geometries using the reference file and the `usmap` package:
 
 ```
 # Read in county groups reference
@@ -73,4 +75,8 @@ merged_sf <- counties_sf %>%
   rename(fips = new_fips_code)
 ```
 
-To avoid having to do this every time, the resulting shapefile is also saved in the repo under `data/usa_merged_shp.gpkg`
+A similar approach can be used with county shapefiles from the `tigris` package.
+
+To avoid having to repeat this process, the resulting harmonized shapefiles are saved in the repository:
+`data/usa_merged_shp.gpkg` is the “nice” shapefile, and
+`data/usa_merged_shp_census_500k.gpkg` is the geographically accurate Census shapefile (zipped due to its size).
