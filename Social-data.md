@@ -4,8 +4,9 @@
 
 ## Global Relative Deprivation Index
 
-TBC
+[Global Gridded Relative Deprivation Index (GRDI)](https://github.com/sparklabnyc/grdi-data)
 
 ## Social Vulnerability Index
 
-[Global Gridded Relative Deprivation Index (GRDI)](https://github.com/sparklabnyc/grdi-data)
+TBC
+
