@@ -21,7 +21,7 @@ Not allowed on any GitHub repos on SPARK LAB NYC GitHub
 
 ### In SPARK Lab NYC
 
-GitHub repo: https://github.com/sparklabnyc/cdc-wonder-population/tree/main/data/population
+GitHub repo: https://github.com/sparklabnyc/cdc-wonder-population/tree/main/data/raw_data
 
 ##  Location of processed mortality files
 
@@ -37,4 +37,4 @@ Not allowed on any GitHub repos on SPARK LAB NYC GitHub
 
 ### In SPARK Lab NYC
 
-GitHub repo: https://github.com/sparklabnyc/cdc-wonder-population/tree/main/data/output (to be added here)
+GitHub repo: https://github.com/sparklabnyc/cdc-wonder-population/tree/main/data/processed
