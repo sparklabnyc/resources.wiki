@@ -1,1 +1,1 @@
-SPARK Lab NYC's guide to cohesive figures for mortality/natality rates by age group, racialized group, race/ethnicity, and sex. Also included are guides for mapping county-level age-standardized mortality rates and county-level standardized mortality ratios.
+SPARK Lab NYC's guide to cohesive figures for mortality/natality counts and rates by age group, racialized group, race/ethnicity, and sex. Also included are guides for mapping county-level age-standardized mortality rates and county-level standardized mortality ratios.
