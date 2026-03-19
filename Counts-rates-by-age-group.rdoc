@@ -1,5 +1,8 @@
 # Plot death counts 
+
+```
 age.colors = met.brewer("Isfahan1", n=18, type="continuous", direction = -1) #5-year age groups #blues = younger --> browns = older
+
 deaths_by_age_fig = deaths_by_age %>% 
 ggplot(aes(x = year, y = death_count, fill = age_group)) + 
 geom_bar(stat = "identity", position = "stack") +
@@ -24,3 +27,4 @@ labs(x = "Year", y = "Deaths") +
         strip.text = element_text(size = 12), #facet wrap subtitles
         legend.position = 'bottom',legend.justification='center',
         legend.background = element_rect(fill="white", size=.5, linetype="dotted"))
+```
