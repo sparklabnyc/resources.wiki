@@ -1,4 +1,4 @@
-SPARK Lab NYC's guide to cohesive figures for mortality/natality counts and rates by:
+SPARK Lab NYC's guide to cohesive figures for mortality/natality counts and rates by
 * age group: MetBrewer "Isfahan1", type="continuous", direction = -1
 * racialized group (race): 
 * race/ethnicity: 
