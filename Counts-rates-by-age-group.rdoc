@@ -2,10 +2,9 @@ age.colors = met.brewer("Isfahan1", n=18, type="continuous", direction = -1) #5-
 
 #Counts
 deaths_by_age_fig = deaths_by_age %>% 
-  ggplot(aes(x = year, y = death_count, fill = age_group)) + 
+ggplot(aes(x = year, y = death_count, fill = age_group)) + 
 geom_bar(stat = "identity", position = "stack") +
-  labs(x = "Year",
-       y = "Deaths") + 
+labs(x = "Year", y = "Deaths") + 
   scale_fill_manual(values = age.colors, name = "Age Groups (years)") +
   guides(fill = guide_legend(nrow = 3, byrow=TRUE)) +
   facet_grid(~ ghe_level1) + 
