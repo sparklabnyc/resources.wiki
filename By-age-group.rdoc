@@ -30,9 +30,10 @@ labs(x = "Year", y = "Deaths") +
 ```
 [deaths_by_age.pdf](https://github.com/user-attachments/files/26122121/deaths_by_age.pdf)
 
+
 # Plot crude death rates by age group
 ```
-## Crude death rates by AGE vs. National - level 1 causes 
+## Crude death rates by Age Groups (Blue/Brown) vs. National (Red)
 age.colors = met.brewer("Isfahan1", n=18, type="continuous", direction = -1)
 
 national_crude_age <- national_age %>%
