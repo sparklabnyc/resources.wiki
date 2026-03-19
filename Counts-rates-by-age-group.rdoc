@@ -1,6 +1,4 @@
-
-
-#### Counts ####
+# Plot death counts 
 age.colors = met.brewer("Isfahan1", n=18, type="continuous", direction = -1) #5-year age groups #blues = younger --> browns = older
 deaths_by_age_fig = deaths_by_age %>% 
 ggplot(aes(x = year, y = death_count, fill = age_group)) + 
