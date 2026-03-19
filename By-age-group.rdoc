@@ -28,6 +28,7 @@ labs(x = "Year", y = "Deaths") +
         legend.position = 'bottom',legend.justification='center',
         legend.background = element_rect(fill="white", size=.5, linetype="dotted"))
 ```
+[deaths_by_age.pdf](https://github.com/user-attachments/files/26122121/deaths_by_age.pdf)
 
 # Plot crude death rates by age group
 ```
@@ -62,4 +63,3 @@ national_crude_age <- national_age %>%
     strip.background = element_blank()
   )
 ```
-[deaths_by_age.pdf](https://github.com/user-attachments/files/26122009/deaths_by_age.pdf)
