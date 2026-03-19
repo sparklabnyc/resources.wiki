@@ -1,4 +1,4 @@
-# Plot death counts 
+# Plot death counts by age group
 
 ```
 age.colors = met.brewer("Isfahan1", n=18, type="continuous", direction = -1) #5-year age groups #blues = younger --> browns = older
@@ -28,3 +28,38 @@ labs(x = "Year", y = "Deaths") +
         legend.position = 'bottom',legend.justification='center',
         legend.background = element_rect(fill="white", size=.5, linetype="dotted"))
 ```
+
+# Plot crude death rates by age group
+```
+## Crude death rates by AGE vs. National - level 1 causes 
+age.colors = met.brewer("Isfahan1", n=18, type="continuous", direction = -1)
+
+national_crude_age <- national_age %>%
+  ggplot(aes(x = year, y = rate, color = group)) +
+  geom_line(linewidth = 1) +
+  facet_wrap(~ ghe_level1, scales = "free_y") +
+  scale_color_manual(
+  values = c(
+    setNames(age.colors[1:18],
+             levels(national_age$group)[1:18]),
+    "National" = "red"
+  ),
+  name = "Age Groups (years)"
+) + 
+  guides(fill = guide_legend(nrow = 3, byrow=TRUE)) + 
+  labs(
+    title = "Annual U.S. Crude Death Rates by Cause and Age Group vs. National Crude Rate (1999–2023)",
+    x = "Year",
+    y = "Crude death rate (per 100,000)"
+  ) +
+  theme_bw() +
+  theme(
+    plot.title = element_text(size = 14, hjust = 0.5),
+    axis.text.x = element_text(size = 8, angle = 90),
+    strip.text = element_text(size = 12), #Cause of death text 
+    legend.position = "bottom",
+    panel.grid = element_blank(),
+    strip.background = element_blank()
+  )
+```
+[deaths_by_age.pdf](https://github.com/user-attachments/files/26122009/deaths_by_age.pdf)
