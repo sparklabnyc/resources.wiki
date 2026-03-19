@@ -62,5 +62,4 @@ national_crude_age <- national_age %>%
     strip.background = element_blank()
   )
 ```
-
-[deaths_by_age.pdf](https://github.com/user-attachments/files/26122121/deaths_by_age.pdf)
+[deaths_by_age.pdf](https://github.com/user-attachments/files/26123538/deaths_by_age.pdf)
