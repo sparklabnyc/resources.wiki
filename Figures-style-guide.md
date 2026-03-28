@@ -361,7 +361,7 @@ ggsave(file.path(figures.folder, "asmr_map_by_race.png"),
 
 * **Map: county standardized mortality ratio — 2024 (county age-standardized mortality rate / national age-standardized mortality rate)** 
 
-<img width="1443" height="586.5" alt="image" src="https://github.com/user-attachments/assets/cd0ecc25-51dd-455b-bfed-899257aa9ce8" />
+<img width="962" height="391" alt="image" src="https://github.com/user-attachments/assets/cd0ecc25-51dd-455b-bfed-899257aa9ce8" />
 
 ```
 # load in modelled posterior summaries
