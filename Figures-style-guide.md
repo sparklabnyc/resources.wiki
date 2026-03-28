@@ -433,4 +433,4 @@ ggplot(smr_dat) +
 ggsave(file.path(figures.folder, "smr_map_2024.png"),
        width = 12, height = 4, dpi = 300)
 ```
-[back to top of page](https://github.com/sparklabnyc/resources/wiki/Figures-style-guide)
+[back to top of page](https://github.com/sparklabnyc/resources/wiki/Figures-style-guide#spark-lab-nycs-r-visualization-style-guide-for-mortalitynatality-data)
