@@ -1,1 +1,1 @@
-This section of the lab wiki has standard templates used in the lab for particular journals.
+Refer to SPARK Lab NYC Basecamp for templates.
