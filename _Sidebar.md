@@ -29,7 +29,6 @@
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
     - [Interactive visualizations on R Shiny](How-to-Host-Shiny-Apps-on-shinyapps.io)
     - [Figures style guide](Figures-style-guide)
-      - [By age group](By-age-group)
 - [Research guidance](Research)
     - [Code reproducibility](Reproducible-Research)
     - [Project design](Project-Design)
