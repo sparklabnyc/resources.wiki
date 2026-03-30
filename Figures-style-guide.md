@@ -7,7 +7,7 @@ This page is a guide for figures for scientific papers, presentations, theses, a
 * **Age Groups (Sequential):**
 The full age variable consists of 18 levels: 17 five-year intervals (starting at 0-5 years old) and a top-coded group for ages 85 and older matching the 18 colours contained in this pallet. If a subset of age groups is being plotted, still use the full pallet.
 
-<img width="591" height="108" alt="image" src="https://github.com/user-attachments/assets/184ad88a-cfca-49df-9fd6-52000232ad63" />
+<img width="591" height="108" alt="image" src="https://github.com/user-attachments/assets/894179d3-813e-4280-b51b-2c4514ff9c67" />
 
 ```
 # colour palette for age groups
@@ -169,7 +169,7 @@ library(dplyr)
 
 * **Stacked Bar: all-cause deaths by age group and year**
 
-<img width="450" height="600" alt="image" src="https://github.com/user-attachments/assets/7e4f3331-fcfb-4e6b-aa6b-41bfac0181ea" />
+<img width="450" height="600" alt="image" src="https://github.com/user-attachments/assets/064b695c-76c3-42a2-bd05-19307b4ef12a" />
 
 ```
 # load raw death count data
@@ -227,7 +227,7 @@ ggsave(file.path(figures.folder, "deaths_by_age.png"),
 
 * **Line Plot: Alzheimer's disease and related dementias age-standardized mortality rate by race** 
 
-<img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/14fac614-2ea6-4ea6-865b-8036ad279679" />
+<img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/3612351e-fe2e-4171-a8b9-6d26980caa4a" />
 
 ```
 # load in modelled posterior summaries
@@ -293,7 +293,7 @@ ggsave(file.path(figures.folder, "asmr_line_by_race.png"),
 
 * **Map: county age-standardized mortality rate — 2024** 
 
-<img width="957.6667" height="391.6667" alt="image" src="https://github.com/user-attachments/assets/6427e8b4-81d8-423f-b5e9-c3e529680bd1" />
+<img width="964" height="392.33334" alt="image" src="https://github.com/user-attachments/assets/9986105e-0384-444a-a0f4-01cd4ca7faa9" />
 
 ```
 # load in modelled posterior summaries
@@ -361,7 +361,7 @@ ggsave(file.path(figures.folder, "asmr_map_by_race.png"),
 
 * **Map: county standardized mortality ratio — 2024 (county age-standardized mortality rate / national age-standardized mortality rate)** 
 
-<img width="962" height="391" alt="image" src="https://github.com/user-attachments/assets/cd0ecc25-51dd-455b-bfed-899257aa9ce8" />
+<img width="954.66667" height="396" alt="image" src="https://github.com/user-attachments/assets/588e90ea-9e51-4a19-9f52-4e549008d48b" />
 
 ```
 # load in modelled posterior summaries
