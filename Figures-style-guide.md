@@ -126,7 +126,7 @@ diverging_rate_colors <- c(
 <br> _bottom_ placement for figure with justification centered for maps
 
 * **Map Projection:** 
-<br> _Albers Equal Area projection_ for US national maps 
+<br> _Albers Equal Area Conic projection_ for US national maps 
 
 ```
 # set the crs to 5070
