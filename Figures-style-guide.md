@@ -63,7 +63,7 @@ race_ethnicity_nat_colors <- c(
 ```
 
 * **Mortality/Natality Rates (Sequential):** 
-For mortality/natality rates being presented sequentially (lowest to highest) (e.g. mapping county-level age-standardized mortality rates)
+This palette is for mortality/natality rates being presented sequentially (lowest to highest) (e.g. mapping county-level age-standardized mortality rates).
 
 | Colour | Level | Hex Code | 
 | :--- | :--- | :--- | 
@@ -78,7 +78,7 @@ sequential_rate_colors <- c("#F2EBCF", "#C4AEDB", "#6B4A9A", "#32135C")
 ```
 
 * **Mortality/Natality Ratios (Diverging):**
-In these ratios, 1 represents the national average; values less than 1 indicate lower-than-average rates, while values greater than 1 indicate higher-than-average rates.
+In these ratios, 1 represents the national average; values less than 1 indicate lower-than-average rates, while values greater than 1 indicate higher-than-average rates. This palette can be used for mapping standardized mortality ratios (SMR).
 
 | Colour | Meaning | Hex Code | Point |
 | :--- | :--- | :--- | :--- |
