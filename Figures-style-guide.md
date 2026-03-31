@@ -63,7 +63,21 @@ race_ethnicity_nat_colors <- c(
   "Non-Hispanic more than one race/Unknown"        = "#555555"   
 )
 ```
+* **Sex Group (Categorical):** This variable refers to an individual's biological sex at birth.
 
+| Colour | Sex | Hex Code | 
+| :--- | :--- | :--- | 
+| ![Dark Cyan](https://img.shields.io/badge/Dark_Cyan-3f6961?style=flat-square) | Female | `#3f6961` |
+| ![Mustard Yellow](https://img.shields.io/badge/Mustard_Yellow-EAB63E?style=flat-square&logoColor=black) | Male | `#EAB63E` |
+
+
+```
+# colour palette for sex
+sex_colors <- c(
+  "Female"       = "#3f6961",  
+  "Male"         = "#EAB63E"  
+)
+```
 * **Mortality/Natality Rates (Sequential):** 
 This palette is for mortality/natality rates being presented sequentially (lowest to highest) (e.g. mapping county-level age-standardized mortality rates).
 
