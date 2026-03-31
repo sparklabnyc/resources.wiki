@@ -2,6 +2,7 @@
 
 ## April 2026
 - Yifei Yu
+- Anna Palmer
 
 ## March 2026
 - Martha Lee
