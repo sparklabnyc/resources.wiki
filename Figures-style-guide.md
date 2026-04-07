@@ -5,7 +5,7 @@ This page is a guide for figures for scientific papers, presentations, theses, a
 ## 1. Colour Palettes
 
 * **Age Groups (Sequential):**
-The full age variable consists of 18 levels: 17 five-year intervals (starting at 0-5 years old) and a top-coded group for ages 85 and older matching the 18 colours contained in this pallet. If a subset of age groups is being plotted, still use the full pallet.
+The full age variable consists of 18 levels: 17 five-year intervals (starting at 0-4 years old) and a top-coded group for ages 85 and older matching the 18 colours contained in this pallet. If a subset of age groups is being plotted, still use the full pallet.
 
 <p align="center">
   <img width="591" height="108" alt="image" src="https://github.com/user-attachments/assets/894179d3-813e-4280-b51b-2c4514ff9c67" />
