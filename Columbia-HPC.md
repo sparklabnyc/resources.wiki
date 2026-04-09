@@ -21,6 +21,47 @@ Once prompted,  you need to provide your usual Columbia password.
 
 To login with Putty, type in username@burg.rcs.columbia.edu, then provide your password
 
+## SSH Shortcut & Passwordless Login
+
+Step 1 : Create the SSH Shortcut
+
+  1. Open Terminal (Mac) or a bash shell (Windows).
+  2. Open (or create) your SSH config file:
+  nano ~/.ssh/config
+  3. Add the following block, replacing abc1234 with your UNI:
+  Host ginsburg
+      HostName burg.rcs.columbia.edu
+      User abc1234
+  4. Save and exit: press Ctrl+X, then Y, then Enter.
+  5. Test it:
+  ssh ginsburg
+  5. You should be prompted for your password as usual — but no
+  more typing the full address.
+
+Step 2 : Remove the Password Prompt (SSH Key)
+
+  1. Generate an SSH key on your local machine (skip if you already have one):
+  ssh-keygen -t ed25519
+  1. Press Enter at every prompt to accept the defaults. This creates ~/.ssh/id_ed25519.pub on your computer.
+  2. Copy your public key — display it in your terminal and select/copy the entire output:
+  cat ~/.ssh/id_ed25519.pub
+  2. It will look something like:
+  ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAA...
+  abc1234@your-computer
+  3. Log into Ginsburg with your password (last time you'll need to):
+  ssh ginsburg
+  4. Once connected, run these commands to paste your key into the right place:
+  mkdir -p ~/.ssh
+  nano ~/.ssh/authorized_keys
+  5. Paste your key (the line you copied in step 2) on a new line, then save: Ctrl+X, Y, Enter.
+  6. Set the correct permissions (required — SSH will ignore the key otherwise):
+  chmod 700 ~/.ssh
+  chmod 600 ~/.ssh/authorized_keys
+  7. Exit and test:
+  exit
+  ssh ginsburg
+  8. You should now be logged in without a password.
+
 ## Submit Account
 You must specify your account whenever you submit a job to the cluster. 
 
