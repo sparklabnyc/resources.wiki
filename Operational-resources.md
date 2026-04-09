@@ -17,6 +17,11 @@ Regular group meeting held once a month usually on a Wednesday (if you don't hav
 - [R repo template](R-project-setup)
 - Research goals plan
 
+### Starting a new project
+
+- Submit a [Project Initiation Form](https://docs.google.com/forms/d/e/1FAIpQLSceUwor-11gna2BJ-lMxGJ4gra4fbvyMMwJ2At3XNZNYkrIWA/viewform?usp=sharing&ouid=100872249122208279594)
+- Once completed, the Lab Manager will add it to the lab's project database and update your Basecamp folder
+
 ## Funding
 
 [Questions to consider](https://john.cs.olemiss.edu/~hcc/researchMethods/notes/HeilmeierQuestions.html) when writing a [research proposal](https://github.com/sparklabnyc/resources/wiki/Project-Design#designing-the-project).
