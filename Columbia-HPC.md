@@ -62,6 +62,37 @@ Step 2 : Remove the Password Prompt (SSH Key)
   ssh ginsburg
   8. You should now be logged in without a password.
 
+## VS Code Remote Development
+
+Instead of editing files through the terminal, you can use Visual Studio Code to browse folders, open files, and edit code on Ginsburg just like it were on your own computer.
+
+Step 0 : Requirements
+
+- Visual Studio Code installed on your computer
+- Your SSH shortcut set up (see previous section — ssh ginsburg must work)
+
+Step 1 : Install the extension
+
+1. Open VS Code.
+2. Click the Extensions icon in the left sidebar (or press Ctrl+Shift+X / Cmd+Shift+X).
+3. Search for Remote - SSH and Remote Explorer and install them .
+
+Step 2 : Connect to Ginsburg
+
+1. In VS Code, open the Remote Explorer panel from the left sidebar (it looks like a monitor icon).
+2. Under Remotes (Tunnels/SSH), you should see ginsburg listed — this comes from your SSH config file set up earlier.
+3. Click the arrow icon next to ginsburg to connect.
+4. A new VS Code window will open. The first time, it will install a small helper on Ginsburg — this takes about a minute.
+5. Once connected, the bottom-left corner of VS Code will show
+
+Step 3 : Open Your Project Folder
+
+1. In the connected window, go to File → Open Folder
+2. Navigate to your project directory on Ginsburg (e.g.,/burg/home/abc1234/your-project/).
+3. Click OK.
+
+You can now browse files in the sidebar, open and edit scripts, and use the built-in terminal (Ctrl+backtick) — all running directly on Ginsburg.
+
 ## Submit Account
 You must specify your account whenever you submit a job to the cluster. 
 
