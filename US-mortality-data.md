@@ -1,3 +1,7 @@
+## Important note
+
+Before thinking about using any of these datasets, you need to fill in the form
+
 ## GitHub repos to process files
 
 [Processing raw files from NCHS](https://github.com/sparklabnyc/nchs_raw_mortality_process)
