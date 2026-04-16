@@ -11,7 +11,9 @@
 ~/data/mortality/US/nchs/raw/
 
 - 1959-2004: /NBER
-- 2005-onwards: individual year folders e.g., 1999/
+- 1999-onwards: individual year folders e.g., 1999/
+
+Where there is overlap, let's use individual year folders please.
 
 ### In SPARK Lab NYC
 
