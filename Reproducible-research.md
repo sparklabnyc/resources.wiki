@@ -1,6 +1,9 @@
 ## Intro to reproducible research
 
 ### Overview
+
+We follow [FAIR data principles](https://www.go-fair.org/fair-principles/) as a baseline!
+
 Scientific findings and evidence are strengthened if they can be replicated and confirmed by other researchers. Transparency in research, through documentation and open access, allows others to reproduce and add to your results. New researchers can reuse data or code from prior projects to verify old findings or develop new analyses.
 
 ### Definitions
