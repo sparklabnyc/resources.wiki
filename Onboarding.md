@@ -1,7 +1,8 @@
 When joining the lab, here are a few things you need to do:
 
+- All contact via the lab manager will be via sparklabnyc@cumc.columbia.edu
 - Take a second to read our [visions and values](https://github.com/sparklabnyc/resources/wiki/About-the-lab) (and please feel free to suggest any improvements!).
-- Get officially added to members of [the team](https://sparklabnyc.github.io/site/the_team.html) (if not already there) by asking the lab manager via sparklabnyc@cumc.columbia.edu.
+- Get officially added to members of [the team](https://sparklabnyc.github.io/site/the_team.html) (if not already there) by asking the lab manager.
 - Get added to the lab [Slack](https://sparklabnyc.slack.com/) by asking the lab manager for an invite.
 - Get added to the lab [Basecamp](https://basecamp.com/) by asking the lab manager for an invite.
 - See [here](https://www.publichealth.columbia.edu/academics/departments/environmental-health-sciences) for more practical things in the department.
