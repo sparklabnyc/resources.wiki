@@ -3,7 +3,7 @@ This page contains information on how to contact and get involved in Spark Lab N
 ## Open source 
 We are committed to collaboration. Many of our research studies, code, and datasets are made publicly available to promote transparency and reproducibility.
 
-Code and data will be available on the [Sparklabnyc GitHub page](https://github.com/sparklabnyc).
+Code and data will be available on the [SPARK Lab NYC GitHub page](https://github.com/sparklabnyc).
 
 ### Replication and citations
 
