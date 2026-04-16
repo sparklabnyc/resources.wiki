@@ -1,3 +1,7 @@
+## Important note
+
+Before thinking about using any of these datasets, first talk to Robbie, and then please fill out a [SPARK Lab Data Use Agreement](https://docs.google.com/forms/d/1Eln-ti1mVu7dFeriDxFq1H_Eq5TEMu2Lo61aLdkRZ9M/edit?usp=forms_home&ouid=100872249122208279594&ths=true).
+
 ## GitHub repos to process files
 
 [Processing raw files from NCHS](https://github.com/sparklabnyc/nchs_raw_natality_process)
