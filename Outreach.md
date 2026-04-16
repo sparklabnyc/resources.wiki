@@ -50,6 +50,7 @@ We aim to make our research accessible and impactful for the communities we serv
 For general inquiries about the lab, research collaborations, or opportunities:
 
 - Lab website:  [SPARK Lab NYC](https://sparklabnyc.github.io/site/home.html)
+- Lab email (generally first port of call!): sparklabnyc@cumc.columbia.edu
 - PI email: [robbie.parks@columbia.edu](mailto:robbie.parks@columbia.edu)
 
 ### Lab members
