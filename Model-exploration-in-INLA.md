@@ -230,8 +230,6 @@ Note that for AT_rw the group model is `rw1` rather than `iid`, because age grou
 
 **AS (age × space):** Do different age groups have different spatial patterns?
 
-**AS (age × space):** Do different age groups have different spatial patterns?
-
 The naive approach — a separate Besag field per age group — is very expensive. If you have 9 age groups this means 9 separate latent fields of size ~3000. A much cheaper alternative is to use INLA's `copy` feature: fit one base spatial field and give each age group a scaled copy of it. Only the scaling factor is estimated per age group.
 
 The trick relies on passing `NA` as the index for rows that do not belong to a given age group. INLA ignores `NA` index values, so each `id_county_as*` variable is only "active" for rows of its own age group. Create these variables in your data preparation step:
