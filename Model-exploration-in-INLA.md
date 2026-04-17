@@ -1,4 +1,4 @@
-# Model Exploration in INA
+# Model Exploration in INLA
 
 Model exploration has two goals: finding a model that fits the data well without overfitting, and finding one that can realistically run on the available compute. The best approach is to add terms to the model one at a time, comparing fit at each step and noting which configurations succeed and which ones crash.
 
