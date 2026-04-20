@@ -1,7 +1,8 @@
 # 2026
 
 ## May 2026
-- 
+- Gabriela Daza
+- Majd Abid, Lawrence Chillrud & Lincole Jiang: GTROPIC Team
 
 ## April 2026
 - Yifei Yu
