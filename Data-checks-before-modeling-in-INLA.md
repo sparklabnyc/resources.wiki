@@ -49,7 +49,7 @@ walk(c("race_eth", "m_age", "m_edu_grp"), function(v) {
 
 ### Missingness in stratifying variables
 
-Check that every row has a valid value for each stratifying variable. 
+Check that every row has a valid value for each stratifying variable:
 
 ```r
 dat %>%
@@ -183,9 +183,9 @@ dat_cy %>%
   print(n = Inf)
 ```
 
-### Outcome coverage by year
+### Denominator coverage by year
 
-Plot the ratio of each outcome-specific denominator to total births by year to determine outcome coverage by year. 
+Plot the ratio of each outcome-specific denominator to total births by year to determine denominator coverage by year: 
 
 ```r
 dat %>%
@@ -209,7 +209,7 @@ dat %>%
   labs(
     x = "Year",
     y = "Outcome coverage (% of total births)",
-    title = "Outcome-specific coverage by year"
+    title = "Denominator coverage by year"
   ) +
   theme_bw()
 ```
@@ -321,7 +321,7 @@ dat %>%
 
 ## Known data limitations 
 
-**2003 birth certificate revision.** Several outcomes (`gdiab`, `nicu`, `surf`, `antibiotic`, `preterm_oe`) were only introduced on the 2003 revised certificate. States adopted the revised certificate at different times between 2003 and 2014. This should be noted as a limitation for analyses and the outcome coverage plots in section 3 can be used to assess the extent of missing data for a given outcome.
+**2003 birth certificate revision.** Several outcomes (`gdiab`, `nicu`, `surf`, `antibiotic`, `preterm_oe`) were only introduced on the 2003 revised certificate. States adopted the revised certificate at different times between 2003 and 2014. This should be noted as a limitation for analyses and the denominator coverage plots in section 3 can be used to assess the extent of missing data for a given outcome.
 
 **Race/ethnicity coding for 2003-2013.** The detailed race variable `mrace` is ~22% missing for 2003–2013 likely due to inconsistent state reporting during the certificate transition. For these years, `race_eth` is constructed primarily from mracehisp, which is complete but combines American Indian/Alaska Native and Asian/Pacific Islander into a single "Non-Hispanic Other" code (`mracehisp == 8`). Records within this group where `mrace` is missing cannot be assigned to AIAN or Asian/PI and are coded as Other/Unknown. AIAN counts are therefore undercounted during 2003–2013 and race-stratified estimates for that group should be interpreted with caution for those years.
 
