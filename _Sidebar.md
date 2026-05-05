@@ -24,6 +24,7 @@
     - [numpyro: Bayesian models](Bayesian-models-in-numpyro)
     - [numpyro: Postprocessing model estimates](Postprocessing-model-estimates)
     - [INLA: Bayesian spatiotemporal model](INLA-Bayesian-Spatiotemporal-Model-Code-Blueprint)
+    - [INLA: Data checks before modeling)
     - [INLA: Model exploration](Model-exploration-in-INLA)
 - [Plotting](Plotting)
     - [Processing shape data](Processing-shape-data)
