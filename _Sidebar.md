@@ -26,6 +26,7 @@
     - [INLA: Data checks before modeling](Data-checks-before-modeling-in-INLA)
     - [INLA: Model exploration](Model-exploration-in-INLA)
     - [INLA: Bayesian spatiotemporal model](INLA-Bayesian-Spatiotemporal-Model-Code-Blueprint)
+    - [INLA: Posterior summaries](Computing-Posterior-Summaries-from-INLA-Samples)
 - [Plotting](Plotting)
     - [Processing shape data](Processing-shape-data)
     - [Plotting model outcomes on a map](Plotting-model-outcomes-on-a-map)
