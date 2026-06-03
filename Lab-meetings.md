@@ -1,5 +1,10 @@
 # 2026
 
+## June 2026
+- Alana Caluwe
+- Ann Dai
+- Param Sampat
+
 ## May 2026
 - Gabriela Daza
 - Majd Abid, Lawrence Chillrud & Lincole Jiang: GTROPIC Team
