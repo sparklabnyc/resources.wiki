@@ -82,10 +82,10 @@ sex_colors <- c(
 * **U.S. Census Region (Categorical):** Geographic regions are based on the U.S. Census Bureau regional classification. These four regions are used for visualization and descriptive analyses.
 | Colour | Region | States Included | Hex Code |
 | :--- | :--- | :--- | :--- | 
- ![Olive Green](https://img.shields.io/badge/Olive_Green-828857?style=flat-square) | Northeast | CT, ME, MA, NH, NJ, NY, PA, RI, VT | #828857|
- ![Sand](https://img.shields.io/badge/Sand-EBD894?style=flat-square)  | Midwest | IL, IN, IA, KS, MI, MN, MO, NE, ND, OH, SD, WI | #EBD894|
- ![Taupe](https://img.shields.io/badge/Taupe-B3936C?style=flat-square) | South | AL, AR, DE, DC, FL, GA, KY, LA, MD, MS, NC, OK, SC, TN, TX, VA, WV | #B3936C |
- ![Blush Pink](https://img.shields.io/badge/Blush_Pink-FABAB7?style=flat-square) | West | AK, AZ, CA, CO, HI, ID, MT, NV, NM, OR, UT, WA, WY | #FABAB7|
+| ![Olive Green](https://img.shields.io/badge/Olive_Green-828857?style=flat-square) | Northeast | CT, ME, MA, NH, NJ, NY, PA, RI, VT | `#828857` |
+| ![Sand](https://img.shields.io/badge/Sand-EBD894?style=flat-square)  | Midwest | IL, IN, IA, KS, MI, MN, MO, NE, ND, OH, SD, WI | `#EBD894` |
+| ![Taupe](https://img.shields.io/badge/Taupe-B3936C?style=flat-square) | South | AL, AR, DE, DC, FL, GA, KY, LA, MD, MS, NC, OK, SC, TN, TX, VA, WV | `#B3936C` |
+| ![Blush Pink](https://img.shields.io/badge/Blush_Pink-FABAB7?style=flat-square) | West | AK, AZ, CA, CO, HI, ID, MT, NV, NM, OR, UT, WA, WY | `#FABAB7` |
 
 ```
  # colour palette for U.S. Census regions
