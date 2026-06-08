@@ -78,6 +78,25 @@ sex_colors <- c(
   "Male"         = "#EAB63E"  
 )
 ```
+
+* **U.S. Census Region (Categorical):** Geographic regions are based on the U.S. Census Bureau regional classification. These four regions are used for visualization and descriptive analyses.
+Colour | Region | States Included | Hex Code
+-- | -- | -- | --
+  | Northeast | CT, ME, MA, NH, NJ, NY, PA, RI, VT | #828857
+  | Midwest | IL, IN, IA, KS, MI, MN, MO, NE, ND, OH, SD, WI | #EBD894
+  | South | AL, AR, DE, DC, FL, GA, KY, LA, MD, MS, NC, OK, SC, TN, TX, VA, WV | #B3936C
+  | West | AK, AZ, CA, CO, HI, ID, MT, NV, NM, OR, UT, WA, WY | #FABAB7
+
+```
+ # colour palette for U.S. Census regions
+region_colors <- c(
+  "Northeast" = "#828857",  # olive green
+  "Midwest"   = "#EBD894",  # sand
+  "South"     = "#B3936C",  # taupe
+  "West"      = "#FABAB7"   # blush pink
+)
+```
+
 * **Mortality/Natality Rates (Sequential):** 
 This palette is for mortality/natality rates being presented sequentially (lowest to highest) (e.g. mapping county-level age-standardized mortality rates).
 
