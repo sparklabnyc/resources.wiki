@@ -79,7 +79,8 @@ sex_colors <- c(
 )
 ```
 
-* **U.S. Census Region (Categorical):** Geographic regions are based on the U.S. Census Bureau regional classification. These four regions are used for visualization and descriptive analyses.
+* **U.S. Census Region (Categorical):** Geographic regions are based on the U.S. Census Bureau regional classification and contain 4 groups: Northeast, Midwest, South, and West.
+
 | Colour | Region | States Included | Hex Code |
 | :--- | :--- | :--- | :--- | 
 | ![Olive Green](https://img.shields.io/badge/Olive_Green-828857?style=flat-square) | Northeast | CT, ME, MA, NH, NJ, NY, PA, RI, VT | `#828857` |
