@@ -60,14 +60,14 @@ The model structure should be selected to match the data and answer relevant res
 ### Relative metrics of fit
 These relative metrics with no intrinsic meaning in isolation as baseline values are a function of the individual dataset but lower values generally suggesting a better balance of accuracy and simplicity relative to competing models.
 
-* 	_DIC (Deviance Information Criterion)_: A measure of predictive fit that penalizes model complexity through evaluation of point estimates.
-* 	_WAIC (Watanabe-Akaike Information Criterion)_: A fully Bayesian alternative to DIC that evaluates the full posterior distribution.
+* 	**_DIC (Deviance Information Criterion)_**: A measure of predictive fit that penalizes model complexity through evaluation of point estimates.
+* 	**_WAIC (Watanabe-Akaike Information Criterion)_**: A fully Bayesian alternative to DIC that evaluates the full posterior distribution.
 
 ### Absolute metrics of fit
 These metrics of fit explains the data on its own scale, without relying on comparisons to competing models. 
 
-* 	_CPO (Conditional Predictive Ordinate)_: Evaluates the model's cross-validatory predictive power. For each data point, it calculates the probability of observing that point if it were left out of the model estimation. High CPO values indicate a good fit; low values point to outliers. CPO values can be examined as plots or summaries (Log Pseudo-Marginal Likelihood).
-* 	_PIT (Probability Integral Transform)_: Used to check if the model's predictive distribution is well-calibrated with values ranging from 0 to 1. A histogram of PIT values should be uniform (flat), indicating the model is well-calibrated.
+* 	**_CPO (Conditional Predictive Ordinate)_**: Evaluates the model's cross-validatory predictive power. For each data point, it calculates the probability of observing that point if it were left out of the model estimation. High CPO values indicate a good fit; low values point to outliers. CPO values can be examined as plots or summaries (Log Pseudo-Marginal Likelihood).
+* 	**_PIT (Probability Integral Transform)_**: Used to check if the model's predictive distribution is well-calibrated with values ranging from 0 to 1. A histogram of PIT values should be uniform (flat), indicating the model is well-calibrated.
 
 ```
 # DIC and WAIC
@@ -97,7 +97,7 @@ hist <- ggplot(data = pit_df, aes(x = pit)) +
 
 Examines whether the optimization algorithms found the global maximum of the joint posterior distribution. If the model is unstable the results are untrustworthy, even if model fit seems strong, as they lack reproducibility and small changes to the data or modelling can result in significant changes. Diagnostic measures include inspecting 1) model optimization log, and 2) Marginal Log-Likelihood (mlik). Additionally, extremely large standard errors or warnings about the Hessian Matrices might indicate model instability. 
 
-* 	_Model optimization log_: INLA has a built-in check for model stability through `model$ok` and `model$mode$mode.status`
+* 	**_Model optimization log_**: INLA has a built-in check for model stability through `model$ok` and `model$mode$mode.status`
 
 | `model$ok` | `model$mode$mode.status` | Interpretation | 
 | :--- | :--- | :--- | 
@@ -107,7 +107,7 @@ Examines whether the optimization algorithms found the global maximum of the joi
 | `FALSE` | Any | **_Failure_**. Generally, it will be clear from looking at the output that model failed |
 
 
-* _Marginal Log-Likelihood_: Gaussian (Laplace) vs Integration values should be similar. A large discrepancy suggests the posterior geometry is problematic and the Laplace approximation may be unreliable. Integration is the gold-standard while Gaussian uses Laplace approximation with assumes the hyperparameter posterior is strictly normal. 
+* **_Marginal Log-Likelihood_**: Gaussian (Laplace) vs Integration values should be similar. A large discrepancy suggests the posterior geometry is problematic and the Laplace approximation may be unreliable. Integration is the gold-standard while Gaussian uses Laplace approximation with assumes the hyperparameter posterior is strictly normal. 
 
 
 ```
