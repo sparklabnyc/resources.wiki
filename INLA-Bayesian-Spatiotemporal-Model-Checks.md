@@ -97,9 +97,6 @@ plot_state_county <- function(county_dat, state_dat, sex_label) {
       plot.subtitle    = element_text(size = 9)
     )
 }
-
- 
-
 ```
 
 ## 2. Global Model Fit
