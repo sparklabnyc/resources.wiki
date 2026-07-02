@@ -50,8 +50,57 @@ fit <- inla(
 
 ## 1. Face Validity
 
-An initial model test should include an examination of model predictions through summary statistics and plots to confirm outcomes appear reasonable and contain valid values. If the model has low face validity, it suggests issues with either input data or the model code. Visualizations are covered in the lab figure style guide (https://github.com/sparklabnyc/resources/wiki/Figures-style-guide).
+An initial model test should include an examination of model outputs through summary statistics and plots to confirm outcomes appear reasonable and contain valid values. For example do areas of high and low rates make sense and do county within states have similar temporal trends. Make sure to examine distributions of estimates across subpopulations, e.g. county-level rates over time across difference race/ethnicity groups. If the model has low face validity, it suggests issues with either input data or the model code. Visualizations are covered in the lab figure style guide (https://github.com/sparklabnyc/resources/wiki/Figures-style-guide).
 
+```
+# Example - function to plot temporal trends in county-level rates over time by state
+# source: https://github.com/sparklabnyc/usa-adrd-bayesian-2025/blob/main/code/model_fit/e_07_state_county_asmr.R
+
+plot_state_county <- function(county_dat, state_dat, sex_label) {
+
+  lookup <- select(state_lookup, state_fips, code_name)
+
+  county_plot <- county_dat %>%
+    mutate(state_fips = str_sub(fips, 1, 2)) %>%
+    left_join(lookup, by = "state_fips") %>%
+    filter(!is.na(code_name))
+
+  state_plot <- state_dat %>%
+    left_join(lookup, by = "state_fips") %>%
+    filter(!is.na(code_name))
+
+  ggplot() +
+    # County lines — grey, thin
+    geom_line(data = county_plot,
+              aes(x = year, y = asmr_mean, group = fips),
+              colour = "grey70", linewidth = 0.3, alpha = 0.6) +
+    # State line — red
+    geom_line(data = state_plot,
+              aes(x = year, y = asmr_mean),
+              colour = "#cc0000", linewidth = 0.7) +
+    scale_y_continuous(limits = c(0, NA)) +
+    facet_wrap(~code_name, scales = "free_y", ncol = 9) +
+    labs(
+      title    = paste0(cause_label, " age-adjusted death rate by state and county"),
+      subtitle = sex_label,
+      x        = NULL,
+      y        = "Age-adjusted death rate (per 100,000)"
+    ) +
+    theme_classic(base_size = 7) +
+    theme(
+      axis.text.x      = element_blank(),
+      axis.ticks.x     = element_blank(),
+      strip.background = element_blank(),
+      strip.text       = element_text(size = 6, face = "bold"),
+      axis.line        = element_line(linewidth = 0.2),
+      axis.ticks.y     = element_line(linewidth = 0.2),
+      plot.subtitle    = element_text(size = 9)
+    )
+}
+
+ 
+
+```
 
 ## 2. Global Model Fit
 
