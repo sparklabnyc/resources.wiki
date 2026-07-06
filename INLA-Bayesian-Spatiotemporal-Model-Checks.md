@@ -69,7 +69,7 @@ plot_state_county <- function(county_dat, state_dat, sex_label) {
     left_join(lookup, by = "state_fips") %>%
     filter(!is.na(code_name))
 
-  ggplot() +
+  plot <- ggplot() +
     # County lines — grey, thin
     geom_line(data = county_plot,
               aes(x = year, y = asmr_mean, group = fips),
@@ -96,6 +96,8 @@ plot_state_county <- function(county_dat, state_dat, sex_label) {
       axis.ticks.y     = element_line(linewidth = 0.2),
       plot.subtitle    = element_text(size = 9)
     )
+ return(plot
+
 }
 ```
 
