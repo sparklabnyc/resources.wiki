@@ -1,6 +1,10 @@
 # 2026
 
 ## June 2026
+- Hyunsun Choi
+- Fintan Mooney
+
+## June 2026
 - Alana Caluwe
 - Ann Dai
 - Param Sampat
