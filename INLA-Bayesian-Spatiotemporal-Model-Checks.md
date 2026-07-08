@@ -288,6 +288,8 @@ res_plot <- ggplot(resid_df, aes(x = obs_deaths, y = res)) +
 While fitted vs observed analysis is overlaps residuals diagnostics, it can better highlight ranges or groups in which the model worked or didn’t work. This can be examined with correlation, visualizations (scatterplot of fitted vs observed data), and standardized mortality ratio. Correlation should be high and scatterplot of fitted vs observed data should have a tight 45-degree diagonal line (1-to-1) with deviations suggesting the the models is poor at predicting that range of values. The Standardized Mortality Ratio (SMR) should hover around 1.0 for every subgroup. If it is >1, the models is underpredicting for the group and if <1, it is overpredicting. 
 
 ```
+# Additional examples: https://github.com/sparklabnyc/usa-adrd-bayesian-2025/blob/main/code/model_fit/e_04_model_fit.R
+
 resid_df <- Posterior_summaries$obs_fitted_county %>% 
   mutate(res = obs_deaths - count_med) 
 
