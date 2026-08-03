@@ -1,6 +1,10 @@
 # 2026
 
-## June 2026
+## August 2026
+- Majd Abid and Lucas Arnaiz
+- Alton Cao 
+
+## July 2026
 - Hyunsun Choi
 - Fintan Mooney
 
