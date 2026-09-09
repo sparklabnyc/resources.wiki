@@ -1,5 +1,9 @@
 # 2026
 
+## September 2026
+- Ann Dai
+- Martha Lee  
+
 ## August 2026
 - Majd Abid and Lucas Arnaiz
 - Alton Cao 
