@@ -33,6 +33,7 @@
     - [Interactive visualizations on R Shiny](How-to-Host-Shiny-Apps-on-shinyapps.io)
     - [Figures style guide](Figures-style-guide)
 - [Research guidance](Research)
+    - [Setting up a new project](Setting-up-a-new-project)
     - [Code reproducibility](Reproducible-Research)
     - [Project design](Project-Design)
     - [Project management](Project-Management-Docs)
