@@ -1,5 +1,9 @@
 # 2026
 
+## October 2026
+- Brandon Lewis
+- Majd Abid  
+
 ## September 2026
 - Ann Dai
 - Martha Lee  
