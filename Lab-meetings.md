@@ -1,5 +1,10 @@
 # 2026
 
+## November 2026
+- Elena Raffetti
+- Martha Lee
+- Carlos Carrillo-Gallegos 
+
 ## October 2026
 - Brandon Lewis
 - Majd Abid  
