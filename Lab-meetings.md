@@ -1,5 +1,13 @@
 # 2026
 
+## January 2027
+- Tory Lynch 
+- Majd Abid 
+
+## December 2026
+- Giuliana Motta
+- G-TROPIC team 
+
 ## November 2026
 - Elena Raffetti
 - Martha Lee
