@@ -45,6 +45,7 @@
     - [Documentation required for publishing work](Documentation-required-for-publishing-work)
     - [Publishing and presenting your work](Publishing-and-presenting-your-work)
     - [Document templates](Document-templates)
+    - [Lab presentation template](Presentation-Template)
     - [Presentation Protocol](Presentation-Protocol)
 - [Lab infrastructure and resources](Lab-infrastructure-and-resources)
    - [Ethics and IRB](Ethics-and-IRB)
